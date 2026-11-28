@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T10:16:58.498086+00:00",
-  "rotation_size": 19,
+  "generated_at": "2026-11-28T18:54:00.417634+00:00",
+  "rotation_size": 21,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,43 +11,28 @@
   ],
   "rotation": [
     {
-      "headline": "China’s AI-powered smart-city model is going global",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03473-6",
-      "timestamp": "2026-11-25",
+      "headline": "Intervista a Michele Tadini nuovo direttore della Biennale Musica di Venezia: “Punto sul piacere di ascoltare”",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/11/michele-tadini-nuovo-direttore-biennale-musica-venezia-intervista/",
+      "timestamp": "2026-11-27T22:00:00+00:00",
       "themes": [
-        "ai"
+        "music"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "sway-fune",
         "veto-l",
         "veto-a",
-        "ordinateur"
+        "aulos"
       ]
     },
     {
-      "headline": "Daily briefing: A powerful HIV vaccine is finally within reach",
+      "headline": "Why the incoming US Congress should ban the development of self-improving AI",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03879-2",
-      "timestamp": "2026-11-25",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11411-9",
+      "url": "https://www.nature.com/articles/d41586-026-03849-8",
       "timestamp": "2026-11-27",
       "themes": [
         "ai"
@@ -64,27 +49,81 @@
       ]
     },
     {
-      "headline": "Nella sua mostra a Rimini Silvia Argiolas dipinge il consumismo come una sirena",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/11/silvia-argiolas-rimini/",
-      "timestamp": "2026-11-28T09:00:00+00:00",
+      "headline": "Postcards from your graves",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03523-z",
+      "timestamp": "2026-11-27",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "timestamp": "2026-11-26",
       "themes": [
-        "preparedness"
+        "ai"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "stoffe",
-        "signum-monitorium",
-        "seismic-noise"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
-      "headline": "A powerful HIV vaccine is finally within reach — thanks to these super antibodies",
+      "headline": "Chromosome ‘glue’ could boost fertility by stabilizing ageing eggs",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03718-4",
+      "url": "https://www.nature.com/articles/d41586-026-03874-7",
+      "timestamp": "2026-11-26",
+      "themes": [
+        "dna"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "From sketch to publication-ready flowchart: how AI tools can bridge the gap",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03513-1",
       "timestamp": "2026-11-25",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Release of mosquitoes infected with virus-fighting bacteria slashes dengue in children",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children",
+      "timestamp": "2026-11-25\nT01:15:00\nZ",
       "themes": [
         "pandemic"
       ],
@@ -93,10 +132,30 @@
       ]
     },
     {
-      "headline": "Audio long read: The world’s most precious brain samples — and what they teach us about being human",
+      "headline": "A ‘Mathathon’ reimagines math in the age of AI",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/mathathon-reimagines-math-age-ai",
+      "timestamp": "2026-11-24\nT03:15:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Brain area’s mysterious role in speech decoded at last",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03900-8",
+      "url": "https://www.nature.com/articles/d41586-026-03800-x",
       "timestamp": "2026-11-27",
       "themes": [
         "neural"
@@ -122,16 +181,23 @@
       ]
     },
     {
-      "headline": "Release of mosquitoes infected with virus-fighting bacteria slashes dengue in children",
+      "headline": "China’s AI-powered smart-city model is going global",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children",
-      "timestamp": "2026-11-25\nT01:15:00\nZ",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03473-6",
+      "timestamp": "2026-11-25",
       "themes": [
-        "pandemic"
+        "ai"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
@@ -172,10 +238,68 @@
       ]
     },
     {
-      "headline": "Brain area’s mysterious role in speech decoded at last",
+      "headline": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03800-x",
+      "url": "https://www.nature.com/articles/s41586-026-11411-9",
+      "timestamp": "2026-11-27",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Europe’s earliest farmers offered milk to their dead",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/europe-s-earliest-farmers-offered-milk-their-dead",
+      "timestamp": "2026-11-25\nT07:01:00\nZ",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Daily briefing: A powerful HIV vaccine is finally within reach",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03879-2",
+      "timestamp": "2026-11-25",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "Nella sua mostra a Rimini Silvia Argiolas dipinge il consumismo come una sirena",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/11/silvia-argiolas-rimini/",
+      "timestamp": "2026-11-28T09:00:00+00:00",
+      "themes": [
+        "preparedness"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "stoffe",
+        "signum-monitorium",
+        "seismic-noise"
+      ]
+    },
+    {
+      "headline": "Audio long read: The world’s most precious brain samples — and what they teach us about being human",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03900-8",
       "timestamp": "2026-11-27",
       "themes": [
         "neural"
@@ -201,6 +325,19 @@
       ]
     },
     {
+      "headline": "A powerful HIV vaccine is finally within reach — thanks to these super antibodies",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03718-4",
+      "timestamp": "2026-11-25",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
       "headline": "Pockets in compacted DNA tune gene activation",
       "lang": "en",
       "source": "Nature briefing",
@@ -222,176 +359,13 @@
       ]
     },
     {
-      "headline": "A ‘Mathathon’ reimagines math in the age of AI",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mathathon-reimagines-math-age-ai",
-      "timestamp": "2026-11-24\nT03:15:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Intervista a Michele Tadini nuovo direttore della Biennale Musica di Venezia: “Punto sul piacere di ascoltare”",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/musica/2026/11/michele-tadini-nuovo-direttore-biennale-musica-venezia-intervista/",
-      "timestamp": "2026-11-27T22:00:00+00:00",
-      "themes": [
-        "music"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "sway-fune",
-        "veto-l",
-        "veto-a",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "From sketch to publication-ready flowchart: how AI tools can bridge the gap",
+      "headline": "The world’s leading science cities are changing — here’s why",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03513-1",
+      "url": "https://www.nature.com/articles/d41586-026-03466-5",
       "timestamp": "2026-11-25",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "La storia di NONSENSE: il magazine che racconta gli individui eccezionali",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/editoria/2026/11/nonsense-magazine/",
-      "timestamp": "2026-11-27T17:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Why the incoming US Congress should ban the development of self-improving AI",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03849-8",
-      "timestamp": "2026-11-27",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "L’elogio del superfluo di Antonio Ovejero. Kitsch, memoria e lusso domestico in mostra a Milano",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/11/antonio-ovejero-mostra-milano/",
-      "timestamp": "2026-11-27T18:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6",
-      "timestamp": "2026-11-26",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
+      "themes": [],
+      "works": []
     },
     {
       "headline": "Scientists scramble to track lead plume from planned U.S. Army blast",
@@ -408,24 +382,41 @@
       ]
     },
     {
-      "headline": "Chromosome ‘glue’ could boost fertility by stabilizing ageing eggs",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03874-7",
-      "timestamp": "2026-11-26",
+      "headline": "La Cappella Sistina delle Alpi è in una valle della Svizzera. La storia",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/dal-mondo/2026/11/chiesa-san-martino-zillis-svizzera/",
+      "timestamp": "2026-11-28T15:00:00+00:00",
       "themes": [
-        "dna"
+        "mountains",
+        "memory"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
       ]
     }
   ]
