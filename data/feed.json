@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:01:51.692764+00:00",
+  "generated_at": "2026-11-30T21:19:15.322983+00:00",
   "rotation_size": 19,
   "silence_phrases": [
     "the world is silent on this archive for now",
@@ -11,63 +11,67 @@
   ],
   "rotation": [
     {
-      "headline": "10 libri da regalare a Natale 2026: arte, fotografia, musica e design",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/editoria/libri/2026/11/10-libri-natale-2026/",
-      "timestamp": "2026-11-29T17:00:00+00:00",
+      "headline": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03883-6",
+      "timestamp": "2026-11-30",
       "themes": [
-        "music"
+        "labor"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "sway-fune",
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Why the incoming US Congress should ban the development of self-improving AI",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03849-8",
+      "timestamp": "2026-11-27",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
         "veto-l",
         "veto-a",
-        "aulos"
+        "ordinateur"
       ]
     },
     {
-      "headline": "Daily briefing: A powerful HIV vaccine is finally within reach",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03879-2",
-      "timestamp": "2026-11-25",
+      "headline": "Lavoro nell’arte: opportunità per artisti, curatori, project manager e direttori artistici",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/jobs/2026/11/lavoro-nellarte-bandi-opportunita-dicembre-2026/",
+      "timestamp": "2026-11-30T08:00:00+00:00",
       "themes": [
-        "pandemic"
+        "labor"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
       ]
     },
     {
-      "headline": "Pockets in compacted DNA tune gene activation",
+      "headline": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03492-3",
-      "timestamp": "2026-11-25",
-      "themes": [
-        "dna"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "China’s AI-powered smart-city model is going global",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03473-6",
-      "timestamp": "2026-11-25",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "timestamp": "2026-11-26",
       "themes": [
         "ai"
       ],
@@ -112,11 +116,11 @@
       ]
     },
     {
-      "headline": "From sketch to publication-ready flowchart: how AI tools can bridge the gap",
+      "headline": "Daily briefing: Rumours fly that AI has cracked Internet encryption",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03513-1",
-      "timestamp": "2026-11-25",
+      "url": "https://www.nature.com/articles/d41586-026-03904-4",
+      "timestamp": "2026-11-27",
       "themes": [
         "ai"
       ],
@@ -132,11 +136,24 @@
       ]
     },
     {
-      "headline": "A Reggio Calabria l’arte greca ritrova la storia. Ma la mostra merita più spazio e più voce",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/11/arte-greca-reggio-calabria-mostra/",
-      "timestamp": "2026-11-29T18:00:00+00:00",
+      "headline": "Release of mosquitoes infected with virus-fighting bacteria slashes dengue in children",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children",
+      "timestamp": "2026-11-25\nT01:15:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "The history of peer review is messy and modern",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03884-5",
+      "timestamp": "2026-11-30",
       "themes": [
         "memory"
       ],
@@ -169,10 +186,128 @@
       ]
     },
     {
-      "headline": "Why the incoming US Congress should ban the development of self-improving AI",
+      "headline": "A little ignorance can make AI more creative",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/little-ignorance-can-make-ai-more-creative",
+      "timestamp": "2026-11-30\nT03:30:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Brain area’s mysterious role in speech decoded at last",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03849-8",
+      "url": "https://www.nature.com/articles/d41586-026-03800-x",
+      "timestamp": "2026-11-27",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
+      "headline": "Einstein Telescope, Atelier dell’Errore e letteratura: gli ultimi appuntamenti della Biennale dello Stretto",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/2026/11/biennale-dello-stretto-appuntamenti-dicembre-2026/",
+      "timestamp": "2026-11-30T08:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Inside the global effort to make sense of AI’s massive Riemann proof",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+      "timestamp": "2026-11-30\nT03:00:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Gli Art Days di Napoli e della Campania arrivano alla sesta edizione: intervista alle ideatrici",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/11/art-days-napoli-campania-2026-intervista/",
+      "timestamp": "2026-11-30T15:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11411-9",
       "timestamp": "2026-11-27",
       "themes": [
         "ai"
@@ -210,11 +345,25 @@
       ]
     },
     {
-      "headline": "A ‘Mathathon’ reimagines math in the age of AI",
+      "headline": "Scientists scramble to track lead plume from planned U.S. Army blast",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mathathon-reimagines-math-age-ai",
-      "timestamp": "2026-11-24\nT03:15:00\nZ",
+      "url": "https://www.science.org/content/article/scientists-scramble-track-lead-plume-planned-u-s-army-blast",
+      "timestamp": "2026-11-24\nT06:25:00\nZ",
+      "themes": [
+        "war"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi"
+      ]
+    },
+    {
+      "headline": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03898-z",
+      "timestamp": "2026-11-30",
       "themes": [
         "ai"
       ],
@@ -230,11 +379,11 @@
       ]
     },
     {
-      "headline": "A fine-grained reconstruction of barley’s evolutionary history",
+      "headline": "Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03494-1",
-      "timestamp": "2026-11-25",
+      "url": "https://www.nature.com/articles/s41586-026-11319-4",
+      "timestamp": "2026-11-30",
       "themes": [
         "memory"
       ],
@@ -267,129 +416,11 @@
       ]
     },
     {
-      "headline": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11411-9",
-      "timestamp": "2026-11-27",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "‘Enormous fear’: Scientist shares arrest by ICE despite pristine paper trail",
+      "headline": "Europe looks beyond its giant telescope to its next big bet",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "timestamp": "2026-11-24\nT11:05:00\nZ",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Scientists scramble to track lead plume from planned U.S. Army blast",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/scientists-scramble-track-lead-plume-planned-u-s-army-blast",
-      "timestamp": "2026-11-24\nT06:25:00\nZ",
-      "themes": [
-        "war"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
-      ]
-    },
-    {
-      "headline": "A powerful HIV vaccine is finally within reach — thanks to these super antibodies",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03718-4",
-      "timestamp": "2026-11-25",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "Brain area’s mysterious role in speech decoded at last",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03800-x",
-      "timestamp": "2026-11-27",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
-      ]
-    },
-    {
-      "headline": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6",
-      "timestamp": "2026-11-26",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Release of mosquitoes infected with virus-fighting bacteria slashes dengue in children",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children",
-      "timestamp": "2026-11-25\nT01:15:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "Life-saving cancer drug pumped out by a plant",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03801-w",
-      "timestamp": "2026-11-27",
+      "url": "https://www.science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet",
+      "timestamp": "2026-11-25\nT06:00:00\nZ",
       "themes": [],
       "works": []
     }
