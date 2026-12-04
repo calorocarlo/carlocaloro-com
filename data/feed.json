@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:51:02.349001+00:00",
-  "rotation_size": 11,
+  "generated_at": "2026-12-04T16:56:33.278003+00:00",
+  "rotation_size": 15,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -10,76 +10,6 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
-    {
-      "headline": "Stracci e reperti immaginari riscrivono la storia al femminile in questa mostra a Londra",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/12/codex-pasqua-siem-londra/",
-      "timestamp": "2026-12-03T18:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Ancient islanders ferried wallabies across the open sea",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
-      "timestamp": "2026-12-03\nT02:50:00\nZ",
-      "themes": [
-        "heritage",
-        "water"
-      ],
-      "works": [
-        "tracing",
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "aulos",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "In refugee camps in Bangladesh, one in five adults has hepatitis C",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c",
-      "timestamp": "2026-12-02\nT12:30:04\nZ",
-      "themes": [
-        "migration"
-      ],
-      "works": [
-        "nilanka"
-      ]
-    },
     {
       "headline": "How the brain makes sense of nerve signals from the gut",
       "lang": "en",
@@ -110,71 +40,11 @@
       ]
     },
     {
-      "headline": "Storia e rilancio di Gabbianelli: il marchio storico del design italiano scommette sull’archivio",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/design/2026/12/design-italiano-gabbianelli-adi-museum-milano/",
-      "timestamp": "2026-12-03T15:15:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Cooperation and conflict below ground",
+      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03686-9",
-      "timestamp": "2026-12-02",
-      "themes": [
-        "war"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
-      ]
-    },
-    {
-      "headline": "Pangenome filtering and Asgard contributions to eukaryotes",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11261-5",
-      "timestamp": "2026-12-02",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03876-5",
-      "timestamp": "2026-12-03",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
+      "timestamp": "2026-12-04",
       "themes": [
         "ai"
       ],
@@ -190,16 +60,17 @@
       ]
     },
     {
-      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11447-x",
-      "timestamp": "2026-12-02",
+      "headline": "A Roma apre al pubblico la Cisterna delle Sette Sale, uno dei serbatoi d’acqua più grandi del mondo antico",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/archeologia-arte-antica/2026/12/apertura-restauro-cisterna-delle-sette-sale-colle-oppio-roma/",
+      "timestamp": "2026-12-04T12:31:00+00:00",
       "themes": [
-        "pandemic"
+        "heritage"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "tracing",
+        "aulos"
       ]
     },
     {
@@ -223,6 +94,35 @@
       ]
     },
     {
+      "headline": "Ancient islanders ferried wallabies across the open sea",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "timestamp": "2026-12-03\nT02:50:00\nZ",
+      "themes": [
+        "water",
+        "heritage"
+      ],
+      "works": [
+        "tracing",
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "aulos",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "Meet the moth with a magnificent moustache — November’s best science images",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03794-6",
+      "timestamp": "2026-12-03",
+      "themes": [],
+      "works": []
+    },
+    {
       "headline": "Il Ministero della Cultura acquisisce l’ex ospedale Santo Spirito di Ventimiglia. Diventerà un polo museale archeologico",
       "lang": "it",
       "source": "Artribune",
@@ -234,6 +134,199 @@
       "works": [
         "tracing",
         "aulos"
+      ]
+    },
+    {
+      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "timestamp": "2026-12-03",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "In refugee camps in Bangladesh, one in five adults has hepatitis C",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c",
+      "timestamp": "2026-12-02\nT12:30:04\nZ",
+      "themes": [
+        "migration"
+      ],
+      "works": [
+        "nilanka"
+      ]
+    },
+    {
+      "headline": "Sottrarsi al ricatto della validazione come arma per difenderci da un futuro oscuro. La musica Metal ci spiega perché",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/metal-teoria-validazione/",
+      "timestamp": "2026-12-04T11:00:00+00:00",
+      "themes": [
+        "music"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "sway-fune",
+        "veto-l",
+        "veto-a",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "A Lucca riapre il Mercato del Carmine. Prodotti agricoli ma anche laboratori, arte, concerti",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/mercato-del-carmine-lucca/",
+      "timestamp": "2026-12-04T10:00:00+00:00",
+      "themes": [
+        "economy"
+      ],
+      "works": [
+        "still-silent-dance",
+        "plus-size",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "natura-morta",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Una mostra spiega quant’è grande Genova: architettura, arte, musica e storia (in un museo rinnovato)",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/2026/12/mostra-grande-genova/",
+      "timestamp": "2026-12-04T15:00:00+00:00",
+      "themes": [
+        "memory",
+        "music"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "dna-dance-needs-action",
+        "still-silent-dance",
+        "tracing",
+        "satellite-aste-telescopiche",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "sway-fune",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "veto-l",
+        "veto-a",
+        "aulos",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "Al Centro Pecci di Prato due artisti trasformano gli oggetti in altri mondi. La recensione",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/karen-kilimnik-alex-ayed-pecci-prato/",
+      "timestamp": "2026-12-03T19:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Why AI alone can’t end language inequality in science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
+      "timestamp": "2026-12-04",
+      "themes": [
+        "ai",
+        "economy",
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "still-silent-dance",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "plus-size",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "natura-morta",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "agon",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11447-x",
+      "timestamp": "2026-12-02",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
       ]
     }
   ]
