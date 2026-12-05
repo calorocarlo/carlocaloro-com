@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T07:33:13.662948+00:00",
-  "rotation_size": 14,
+  "generated_at": "2026-12-05T17:08:49.461043+00:00",
+  "rotation_size": 16,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -10,6 +10,24 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
+    {
+      "headline": "US military holds 8th parachute drill at Okinawa base despite call for cancellation",
+      "lang": "en",
+      "source": "aa.com.tr",
+      "url": "https://aa.com.tr/en/asia-pacific/us-military-holds-8th-parachute-drill-at-okinawa-base-despite-call-for-cancellation/4148822",
+      "timestamp": "2026-12-05T12:30:00+00:00",
+      "themes": [
+        "preparedness",
+        "war"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "stoffe",
+        "signum-monitorium",
+        "seismic-noise"
+      ]
+    },
     {
       "headline": "What’s going on with AI and Internet encryption?",
       "lang": "en",
@@ -31,17 +49,175 @@
       ]
     },
     {
-      "headline": "A Roma apre al pubblico la Cisterna delle Sette Sale, uno dei serbatoi d’acqua più grandi del mondo antico",
+      "headline": "US F - 16 jet  struck by a missile fired by another US jet , Iran top military command claims",
+      "lang": "en",
+      "source": "aa.com.tr",
+      "url": "https://aa.com.tr/en/americas/us-f-16-jet-struck-by-a-missile-fired-by-another-us-jet-irans-top-military-command-claims/4148622",
+      "timestamp": "2026-12-05T12:30:00+00:00",
+      "themes": [
+        "war"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi"
+      ]
+    },
+    {
+      "headline": "Zlatan Ibrahimovic gets down to work as a fearsome gangster on MobLand",
+      "lang": "en",
+      "source": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/tv/tv-news/mobland-zlatan-ibrahimovic-guy-ritchie-37942682",
+      "timestamp": "2026-12-05T12:30:00+00:00",
+      "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11447-x",
+      "timestamp": "2026-12-02",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "I video d’archivio delle famiglie italiane che raccontano come si cucinava a casa diventano una performance audiovisiva a Napoli",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/archeologia-arte-antica/2026/12/apertura-restauro-cisterna-delle-sette-sale-colle-oppio-roma/",
-      "timestamp": "2026-12-04T12:31:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/saran-cotti-chiara-ascari-cibo-memoria-archivi-familiari/",
+      "timestamp": "2026-12-05T08:00:00+00:00",
       "themes": [
-        "heritage"
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "C’è una dinastia austro-ungarica dietro alle paillettes che fanno brillare le passerelle",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/2026/12/paillettes-moda-bilics/",
+      "timestamp": "2026-12-05T10:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "timestamp": "2026-12-03",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
+      "timestamp": "2026-12-04\nT01:30:00\nZ",
+      "themes": [
+        "economy"
+      ],
+      "works": [
+        "still-silent-dance",
+        "plus-size",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "natura-morta",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Daryl Bean ,  true trade unionist  who led the 1991 public service strike , dead at 84",
+      "lang": "en",
+      "source": "ottawacitizen.com",
+      "url": "https://ottawacitizen.com/public-service/daryl-bean-psac-public-service-dead/",
+      "timestamp": "2026-12-05T12:30:00+00:00",
+      "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Ancient islanders ferried wallabies across the open sea",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "timestamp": "2026-12-03\nT02:50:00\nZ",
+      "themes": [
+        "heritage",
+        "water"
       ],
       "works": [
         "tracing",
-        "aulos"
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "aulos",
+        "flusso"
       ]
     },
     {
@@ -98,143 +274,42 @@
       ]
     },
     {
-      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
+      "headline": "A drug to help keep common breast tumours at bay",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11447-x",
-      "timestamp": "2026-12-02",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03876-5",
-      "timestamp": "2026-12-03",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03971-7",
+      "url": "https://www.nature.com/articles/d41586-026-03902-6",
       "timestamp": "2026-12-03",
       "themes": [],
       "works": []
     },
     {
-      "headline": "Cosa sono questi meme iper-barocchi che prendono in giro l’intelligenza artificiale?",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/new-media/2026/12/meme-ai-maximalism/",
-      "timestamp": "2026-12-04T17:00:00+00:00",
+      "headline": "El Niño - fueled marine heat wave threatens kelp forests -- but may point a way forward for conservation in Monterey Bay",
+      "lang": "en",
+      "source": "pressdemocrat.com",
+      "url": "https://www.pressdemocrat.com/2026/12/05/el-nino-fueled-marine-heat-wave-threatens-kelp-forests-but-may-point-a-way-forward-for-conservation-in-monterey-bay/",
+      "timestamp": "2026-12-05T12:30:00+00:00",
       "themes": [
-        "ai"
+        "environment"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Storia di Minima Gallery a Milano, dove l’arte si fa piccola e trova spazio nelle cose di tutti i giorni",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/minima-gallery-milano-storia/",
-      "timestamp": "2026-12-04T16:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
+        "genofish",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "dynamic-equilibrium",
         "small-root-plant-space",
-        "autarchic-iron",
+        "analog-ondograph",
         "monument-unknown-animals",
-        "bluemoon-operation",
         "absorption",
-        "hidden-in-plain-sight",
+        "myim",
+        "pseudomonas-aeruginosa",
+        "signum-monitorium",
         "deepest-point-tiber",
         "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
-      "timestamp": "2026-12-04\nT01:30:00\nZ",
-      "themes": [
-        "economy"
-      ],
-      "works": [
-        "still-silent-dance",
-        "plus-size",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
         "natura-morta",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Dalla musica di Alvin Curran al caso Moro. Recensioni delle nuove mostre di Fondazione ICA a Milano",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/12/fondazione-ica-milano-2026/",
-      "timestamp": "2026-12-04T18:00:00+00:00",
-      "themes": [
-        "music"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "sway-fune",
-        "veto-l",
-        "veto-a",
-        "aulos"
+        "seismic-noise"
       ]
     },
     {
@@ -258,76 +333,23 @@
       ]
     },
     {
-      "headline": "Una mostra spiega quant’è grande Genova: architettura, arte, musica e storia (in un museo rinnovato)",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/12/mostra-grande-genova/",
-      "timestamp": "2026-12-04T15:00:00+00:00",
-      "themes": [
-        "music",
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "dna-dance-needs-action",
-        "still-silent-dance",
-        "tracing",
-        "satellite-aste-telescopiche",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "sway-fune",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "veto-l",
-        "veto-a",
-        "aulos",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03759-9",
-      "timestamp": "2026-12-04",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Ancient islanders ferried wallabies across the open sea",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
-      "timestamp": "2026-12-03\nT02:50:00\nZ",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "timestamp": "2026-12-05",
       "themes": [
-        "water",
-        "heritage"
+        "ai"
       ],
       "works": [
-        "tracing",
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "aulos",
-        "flusso"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     }
   ]
