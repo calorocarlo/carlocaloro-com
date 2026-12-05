@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T17:08:49.461043+00:00",
-  "rotation_size": 16,
+  "generated_at": "2026-12-05T23:13:23.302891+00:00",
+  "rotation_size": 9,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,21 +11,16 @@
   ],
   "rotation": [
     {
-      "headline": "US military holds 8th parachute drill at Okinawa base despite call for cancellation",
+      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
       "lang": "en",
-      "source": "aa.com.tr",
-      "url": "https://aa.com.tr/en/asia-pacific/us-military-holds-8th-parachute-drill-at-okinawa-base-despite-call-for-cancellation/4148822",
-      "timestamp": "2026-12-05T12:30:00+00:00",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11447-x",
+      "timestamp": "2026-12-02",
       "themes": [
-        "preparedness",
-        "war"
+        "pandemic"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "stoffe",
-        "signum-monitorium",
-        "seismic-noise"
+        "pseudomonas-aeruginosa"
       ]
     },
     {
@@ -49,102 +44,31 @@
       ]
     },
     {
-      "headline": "US F - 16 jet  struck by a missile fired by another US jet , Iran top military command claims",
+      "headline": "Ancient islanders ferried wallabies across the open sea",
       "lang": "en",
-      "source": "aa.com.tr",
-      "url": "https://aa.com.tr/en/americas/us-f-16-jet-struck-by-a-missile-fired-by-another-us-jet-irans-top-military-command-claims/4148622",
-      "timestamp": "2026-12-05T12:30:00+00:00",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "timestamp": "2026-12-03\nT02:50:00\nZ",
       "themes": [
-        "war"
+        "water",
+        "heritage"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
-      ]
-    },
-    {
-      "headline": "Zlatan Ibrahimovic gets down to work as a fearsome gangster on MobLand",
-      "lang": "en",
-      "source": "mirror.co.uk",
-      "url": "https://www.mirror.co.uk/tv/tv-news/mobland-zlatan-ibrahimovic-guy-ritchie-37942682",
-      "timestamp": "2026-12-05T12:30:00+00:00",
-      "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11447-x",
-      "timestamp": "2026-12-02",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "I video d’archivio delle famiglie italiane che raccontano come si cucinava a casa diventano una performance audiovisiva a Napoli",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/saran-cotti-chiara-ascari-cibo-memoria-archivi-familiari/",
-      "timestamp": "2026-12-05T08:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
         "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
+        "analog-ondograph",
         "absorption",
-        "hidden-in-plain-sight",
+        "signum-monitorium",
         "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
+        "aulos",
+        "flusso"
       ]
     },
     {
-      "headline": "C’è una dinastia austro-ungarica dietro alle paillettes che fanno brillare le passerelle",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/2026/12/paillettes-moda-bilics/",
-      "timestamp": "2026-12-05T10:00:00+00:00",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03876-5",
-      "timestamp": "2026-12-03",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
+      "timestamp": "2026-12-04",
       "themes": [
         "ai"
       ],
@@ -160,65 +84,13 @@
       ]
     },
     {
-      "headline": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+      "headline": "Meet the moth with a magnificent moustache — November’s best science images",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
-      "timestamp": "2026-12-04\nT01:30:00\nZ",
-      "themes": [
-        "economy"
-      ],
-      "works": [
-        "still-silent-dance",
-        "plus-size",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "natura-morta",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Daryl Bean ,  true trade unionist  who led the 1991 public service strike , dead at 84",
-      "lang": "en",
-      "source": "ottawacitizen.com",
-      "url": "https://ottawacitizen.com/public-service/daryl-bean-psac-public-service-dead/",
-      "timestamp": "2026-12-05T12:30:00+00:00",
-      "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Ancient islanders ferried wallabies across the open sea",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
-      "timestamp": "2026-12-03\nT02:50:00\nZ",
-      "themes": [
-        "heritage",
-        "water"
-      ],
-      "works": [
-        "tracing",
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "aulos",
-        "flusso"
-      ]
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03794-6",
+      "timestamp": "2026-12-03",
+      "themes": [],
+      "works": []
     },
     {
       "headline": "Why AI alone can’t end language inequality in science",
@@ -227,9 +99,9 @@
       "url": "https://www.nature.com/articles/d41586-026-03959-3",
       "timestamp": "2026-12-04",
       "themes": [
+        "ai",
         "language",
-        "economy",
-        "ai"
+        "economy"
       ],
       "works": [
         "revesso",
@@ -274,50 +146,11 @@
       ]
     },
     {
-      "headline": "A drug to help keep common breast tumours at bay",
+      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03902-6",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
       "timestamp": "2026-12-03",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "El Niño - fueled marine heat wave threatens kelp forests -- but may point a way forward for conservation in Monterey Bay",
-      "lang": "en",
-      "source": "pressdemocrat.com",
-      "url": "https://www.pressdemocrat.com/2026/12/05/el-nino-fueled-marine-heat-wave-threatens-kelp-forests-but-may-point-a-way-forward-for-conservation-in-monterey-bay/",
-      "timestamp": "2026-12-05T12:30:00+00:00",
-      "themes": [
-        "environment"
-      ],
-      "works": [
-        "genofish",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "dynamic-equilibrium",
-        "small-root-plant-space",
-        "analog-ondograph",
-        "monument-unknown-animals",
-        "absorption",
-        "myim",
-        "pseudomonas-aeruginosa",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "natura-morta",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-02726-8",
-      "timestamp": "2026-12-04",
       "themes": [
         "ai"
       ],
@@ -330,6 +163,29 @@
         "veto-l",
         "veto-a",
         "ordinateur"
+      ]
+    },
+    {
+      "headline": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
+      "timestamp": "2026-12-04\nT01:30:00\nZ",
+      "themes": [
+        "economy"
+      ],
+      "works": [
+        "still-silent-dance",
+        "plus-size",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "natura-morta",
+        "agon"
       ]
     },
     {
