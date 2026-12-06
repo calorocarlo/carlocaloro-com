@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:13:23.302891+00:00",
+  "generated_at": "2026-12-06T07:20:56.268020+00:00",
   "rotation_size": 9,
   "silence_phrases": [
     "the world is silent on this archive for now",
@@ -11,23 +11,10 @@
   ],
   "rotation": [
     {
-      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
+      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11447-x",
-      "timestamp": "2026-12-02",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "What’s going on with AI and Internet encryption?",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03989-x",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
       "timestamp": "2026-12-04",
       "themes": [
         "ai"
@@ -64,85 +51,16 @@
       ]
     },
     {
-      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
+      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-02726-8",
-      "timestamp": "2026-12-04",
+      "url": "https://www.nature.com/articles/s41586-026-11447-x",
+      "timestamp": "2026-12-02",
       "themes": [
-        "ai"
+        "pandemic"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Meet the moth with a magnificent moustache — November’s best science images",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03794-6",
-      "timestamp": "2026-12-03",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Why AI alone can’t end language inequality in science",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03959-3",
-      "timestamp": "2026-12-04",
-      "themes": [
-        "ai",
-        "language",
-        "economy"
-      ],
-      "works": [
-        "revesso",
-        "still-silent-dance",
-        "tracing",
-        "tressa",
-        "occhi-eye-code-agency",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "lipogesture",
-        "plus-size",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "natura-morta",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "agon",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
+        "pseudomonas-aeruginosa"
       ]
     },
     {
@@ -189,11 +107,93 @@
       ]
     },
     {
+      "headline": "Jon Clardy obituary: virtuosic detective of natural molecules",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03893-4",
+      "timestamp": "2026-12-03",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Why AI alone can’t end language inequality in science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
+      "timestamp": "2026-12-04",
+      "themes": [
+        "language",
+        "economy",
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "still-silent-dance",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "plus-size",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "natura-morta",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "agon",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
       "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
       "lang": "en",
       "source": "Nature briefing",
       "url": "https://www.nature.com/articles/d41586-026-03994-0",
       "timestamp": "2026-12-05",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "What’s going on with AI and Internet encryption?",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03989-x",
+      "timestamp": "2026-12-04",
       "themes": [
         "ai"
       ],
