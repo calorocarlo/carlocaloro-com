@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:03:09.827719+00:00",
+  "generated_at": "2026-12-06T23:17:45.705997+00:00",
   "rotation_size": 13,
   "silence_phrases": [
     "the world is silent on this archive for now",
@@ -34,14 +34,86 @@
       ]
     },
     {
+      "headline": "Su Sky Arte il viaggio della serie In Comune approda a Gaeta",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/sky-arte-serie-gaeta/",
+      "timestamp": "2026-12-06T10:00:00+00:00",
+      "themes": [
+        "collective"
+      ],
+      "works": [
+        "revesso",
+        "skin-to-skin",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "infiltr-azioni",
+        "binding-or-not-binding",
+        "repubblica-del-fare"
+      ]
+    },
+    {
+      "headline": "Why AI alone can’t end language inequality in science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
+      "timestamp": "2026-12-04",
+      "themes": [
+        "economy",
+        "language",
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "still-silent-dance",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "plus-size",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "natura-morta",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "agon",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
       "headline": "Ancient islanders ferried wallabies across the open sea",
       "lang": "en",
       "source": "Science Magazine",
       "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
       "timestamp": "2026-12-03\nT02:50:00\nZ",
       "themes": [
-        "water",
-        "heritage"
+        "heritage",
+        "water"
       ],
       "works": [
         "tracing",
@@ -52,6 +124,72 @@
         "aulos",
         "flusso"
       ]
+    },
+    {
+      "headline": "Il marchio che fece cambiare faccia alla radio e alla tv. La storia di Brionvega in mostra a Parma",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/mostra-brionvega-parma/",
+      "timestamp": "2026-12-06T19:00:00+00:00",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "What’s going on with AI and Internet encryption?",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03989-x",
+      "timestamp": "2026-12-04",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "HHS proposal would shift ethical oversight of some human studies to investigators",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/hhs-proposal-would-shift-ethical-oversight-some-human-studies-investigators",
+      "timestamp": "2026-12-02\nT02:10:00\nZ",
+      "themes": [],
+      "works": []
     },
     {
       "headline": "What the world’s biggest AI research conference reveals about the future of the field",
@@ -152,11 +290,11 @@
       ]
     },
     {
-      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03876-5",
-      "timestamp": "2026-12-03",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "timestamp": "2026-12-05",
       "themes": [
         "ai"
       ],
@@ -185,20 +323,11 @@
       ]
     },
     {
-      "headline": "Ice-age France witnessed various population influxes",
+      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03289-4",
-      "timestamp": "2026-12-02",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "timestamp": "2026-12-05",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "timestamp": "2026-12-03",
       "themes": [
         "ai"
       ],
@@ -214,139 +343,10 @@
       ]
     },
     {
-      "headline": "L’artista Jeff Koons è per la prima volta a Palermo in un cortocircuito tra cultura pop e storia millenaria",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/12/jeff-koons-tribute-palazzo-reale-palermo-mostra/",
-      "timestamp": "2026-12-06T08:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "What’s going on with AI and Internet encryption?",
+      "headline": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03989-x",
-      "timestamp": "2026-12-04",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Su Sky Arte il viaggio della serie In Comune approda a Gaeta",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/sky-arte-serie-gaeta/",
-      "timestamp": "2026-12-06T10:00:00+00:00",
-      "themes": [
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
-      ]
-    },
-    {
-      "headline": "Why AI alone can’t end language inequality in science",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03959-3",
-      "timestamp": "2026-12-04",
-      "themes": [
-        "economy",
-        "language",
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "still-silent-dance",
-        "tracing",
-        "tressa",
-        "occhi-eye-code-agency",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "lipogesture",
-        "plus-size",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "natura-morta",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "agon",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03971-7",
+      "url": "https://www.nature.com/articles/s41586-026-11476-6",
       "timestamp": "2026-12-03",
       "themes": [],
       "works": []
