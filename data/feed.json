@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:55:32.421577+00:00",
-  "rotation_size": 13,
+  "generated_at": "2026-12-07T21:48:10.180879+00:00",
+  "rotation_size": 15,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,56 +11,28 @@
   ],
   "rotation": [
     {
-      "headline": "Ancient islanders ferried wallabies across the open sea",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
-      "timestamp": "2026-12-03\nT02:50:00\nZ",
+      "headline": "Opportunità di lavoro nell’arte e nella cultura da Comune di Cesena e Fondazione LAM, Università Tor Vergata, NABA, SMACH e Club Silencio",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/jobs/2026/12/lavoro-nellarte-cultura-opportunita-dicembre-2026/",
+      "timestamp": "2026-12-07T16:00:00+00:00",
       "themes": [
-        "water",
-        "heritage"
-      ],
-      "works": [
-        "tracing",
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "aulos",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "timestamp": "2026-12-05",
-      "themes": [
-        "ai"
+        "collective",
+        "labor"
       ],
       "works": [
         "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11447-x",
-      "timestamp": "2026-12-02",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
+        "still-silent-dance",
+        "skin-to-skin",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "infiltr-azioni",
+        "autarchic-iron",
+        "binding-or-not-binding",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
       ]
     },
     {
@@ -69,169 +41,6 @@
       "source": "Nature briefing",
       "url": "https://www.nature.com/articles/d41586-026-03989-x",
       "timestamp": "2026-12-04",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Su Sky Arte il viaggio della serie In Comune approda a Gaeta",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/sky-arte-serie-gaeta/",
-      "timestamp": "2026-12-06T10:00:00+00:00",
-      "themes": [
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
-      ]
-    },
-    {
-      "headline": "L’esperimento fra danza e architettura della progettista Silvia Cassetta",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/2026/12/silvia-cassetta-danza-architettura/",
-      "timestamp": "2026-12-06T11:00:00+00:00",
-      "themes": [
-        "body"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "revesso",
-        "dna-dance-needs-action",
-        "still-silent-dance",
-        "genofish",
-        "tracing",
-        "tressa",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "occhi-eye-code-agency",
-        "biofeedback-vegetale",
-        "stoffe",
-        "memory-foam",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "skin-to-skin",
-        "lipogesture",
-        "moving-around-skin",
-        "tote",
-        "stretching-the-life",
-        "symbiotic-resonance",
-        "plus-size",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "dynamic-equilibrium",
-        "infiltr-azioni",
-        "instant-soluble",
-        "sway-fune",
-        "small-root-plant-space",
-        "sneak-peek",
-        "monument-unknown-animals",
-        "binding-or-not-binding",
-        "hidden-in-plain-sight",
-        "myim",
-        "pseudomonas-aeruginosa",
-        "disoccupazione-suolo-pubblico",
-        "lumpenwringer",
-        "soglie",
-        "soft-hard",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "piedi",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "natura-morta",
-        "apaf1-bcl2",
-        "nice-to-meet-me",
-        "veto-l",
-        "agon",
-        "aulos",
-        "pentagono",
-        "lanterne",
-        "tanato",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03892-5",
-      "timestamp": "2026-12-02",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Il marchio che fece cambiare faccia alla radio e alla tv. La storia di Brionvega in mostra a Parma",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/design/2026/12/mostra-brionvega-parma/",
-      "timestamp": "2026-12-06T19:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03876-5",
-      "timestamp": "2026-12-03",
       "themes": [
         "ai"
       ],
@@ -270,11 +79,90 @@
       ]
     },
     {
-      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
+      "headline": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-02726-8",
-      "timestamp": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03964-6",
+      "timestamp": "2026-12-07",
+      "themes": [
+        "music"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "sway-fune",
+        "veto-l",
+        "veto-a",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "This climate scientist provided cool guidance amid record heat",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03731-7",
+      "timestamp": "2026-12-07",
+      "themes": [
+        "environment"
+      ],
+      "works": [
+        "genofish",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "dynamic-equilibrium",
+        "small-root-plant-space",
+        "analog-ondograph",
+        "monument-unknown-animals",
+        "absorption",
+        "myim",
+        "pseudomonas-aeruginosa",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "natura-morta",
+        "seismic-noise"
+      ]
+    },
+    {
+      "headline": "How secret work by female programmers laid the foundations for computing",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03963-7",
+      "timestamp": "2026-12-07",
+      "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "The vaccine champion who filled a science void left by the US government",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03738-0",
+      "timestamp": "2026-12-07",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "timestamp": "2026-12-05",
       "themes": [
         "ai"
       ],
@@ -290,35 +178,39 @@
       ]
     },
     {
-      "headline": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+      "headline": "This doctor is fighting the deadliest Ebola outbreak on record",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11476-6",
-      "timestamp": "2026-12-03",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Why AI alone can’t end language inequality in science",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03959-3",
-      "timestamp": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03735-3",
+      "timestamp": "2026-12-07",
       "themes": [
-        "ai",
-        "language",
-        "economy"
+        "pandemic"
       ],
       "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "Patti Smith e Soundwalk Collective portano alla Triennale di Milano un’esperienza tra suono, poesia e memoria",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/triennale-milano-correspondences-soundwalk-collective-patti-smith/",
+      "timestamp": "2026-12-07T12:00:00+00:00",
+      "themes": [
+        "memory",
+        "language"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
         "revesso",
         "still-silent-dance",
         "tracing",
         "tressa",
-        "occhi-eye-code-agency",
+        "memory-foam",
         "cilindri-plexiglas",
         "progetto-generativo-unwritten",
         "lipogesture",
-        "plus-size",
         "body-of-words",
         "puppet-tragedy-2023",
         "puppet-tragedy-2024",
@@ -328,26 +220,119 @@
         "novellae",
         "ode-al-fallimento",
         "instant-soluble",
+        "small-root-plant-space",
         "autarchic-iron",
+        "monument-unknown-animals",
         "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
         "ruet-moles-machina-mundi",
         "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
         "soglie",
         "soft-hard",
+        "piedi",
         "nilanka",
         "io-nel-progetto-di-un-altro",
         "day-doesnt-know-night",
-        "natura-morta",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "tanato",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "NASA’s Roman telescope reveals its first sweeping views",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views",
+      "timestamp": "2026-12-07\nT04:00:00\nZ",
+      "themes": [
+        "heritage"
+      ],
+      "works": [
+        "tracing",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Findings upend long-held ideas about how brain’s key gateway works",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works",
+      "timestamp": "2026-12-07\nT11:00:00\nZ",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
+      "headline": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03764-y",
+      "timestamp": "2026-12-07",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Ancient islanders ferried wallabies across the open sea",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "timestamp": "2026-12-03\nT02:50:00\nZ",
+      "themes": [
+        "heritage",
+        "water"
+      ],
+      "works": [
+        "tracing",
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "aulos",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "The mathematician at the centre of the AI storm",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03730-8",
+      "timestamp": "2026-12-07",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
         "nice-to-meet-me",
         "veto-l",
         "veto-a",
-        "agon",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
         "ordinateur"
       ]
     }
