@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:17:45.705997+00:00",
+  "generated_at": "2026-12-07T07:55:32.421577+00:00",
   "rotation_size": 13,
   "silence_phrases": [
     "the world is silent on this archive for now",
@@ -11,109 +11,14 @@
   ],
   "rotation": [
     {
-      "headline": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
-      "timestamp": "2026-12-04\nT01:30:00\nZ",
-      "themes": [
-        "economy"
-      ],
-      "works": [
-        "still-silent-dance",
-        "plus-size",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "natura-morta",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Su Sky Arte il viaggio della serie In Comune approda a Gaeta",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/sky-arte-serie-gaeta/",
-      "timestamp": "2026-12-06T10:00:00+00:00",
-      "themes": [
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
-      ]
-    },
-    {
-      "headline": "Why AI alone can’t end language inequality in science",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03959-3",
-      "timestamp": "2026-12-04",
-      "themes": [
-        "economy",
-        "language",
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "still-silent-dance",
-        "tracing",
-        "tressa",
-        "occhi-eye-code-agency",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "lipogesture",
-        "plus-size",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "natura-morta",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "agon",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
-      ]
-    },
-    {
       "headline": "Ancient islanders ferried wallabies across the open sea",
       "lang": "en",
       "source": "Science Magazine",
       "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
       "timestamp": "2026-12-03\nT02:50:00\nZ",
       "themes": [
-        "heritage",
-        "water"
+        "water",
+        "heritage"
       ],
       "works": [
         "tracing",
@@ -126,40 +31,36 @@
       ]
     },
     {
-      "headline": "Il marchio che fece cambiare faccia alla radio e alla tv. La storia di Brionvega in mostra a Parma",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/design/2026/12/mostra-brionvega-parma/",
-      "timestamp": "2026-12-06T19:00:00+00:00",
+      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "timestamp": "2026-12-05",
       "themes": [
-        "memory"
+        "ai"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11447-x",
+      "timestamp": "2026-12-02",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
       ]
     },
     {
@@ -183,32 +84,22 @@
       ]
     },
     {
-      "headline": "HHS proposal would shift ethical oversight of some human studies to investigators",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/hhs-proposal-would-shift-ethical-oversight-some-human-studies-investigators",
-      "timestamp": "2026-12-02\nT02:10:00\nZ",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-02726-8",
-      "timestamp": "2026-12-04",
+      "headline": "Su Sky Arte il viaggio della serie In Comune approda a Gaeta",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/sky-arte-serie-gaeta/",
+      "timestamp": "2026-12-06T10:00:00+00:00",
       "themes": [
-        "ai"
+        "collective"
       ],
       "works": [
         "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "skin-to-skin",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "infiltr-azioni",
+        "binding-or-not-binding",
+        "repubblica-del-fare"
       ]
     },
     {
@@ -290,36 +181,49 @@
       ]
     },
     {
-      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "headline": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "timestamp": "2026-12-05",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
+      "url": "https://www.nature.com/articles/d41586-026-03892-5",
+      "timestamp": "2026-12-02",
+      "themes": [],
+      "works": []
     },
     {
-      "headline": "Author Correction: Virus reactivation in acute and long COVID-19",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11447-x",
-      "timestamp": "2026-12-02",
+      "headline": "Il marchio che fece cambiare faccia alla radio e alla tv. La storia di Brionvega in mostra a Parma",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/mostra-brionvega-parma/",
+      "timestamp": "2026-12-06T19:00:00+00:00",
       "themes": [
-        "pandemic"
+        "memory"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
       ]
     },
     {
@@ -343,6 +247,49 @@
       ]
     },
     {
+      "headline": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
+      "timestamp": "2026-12-04\nT01:30:00\nZ",
+      "themes": [
+        "economy"
+      ],
+      "works": [
+        "still-silent-dance",
+        "plus-size",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "natura-morta",
+        "agon"
+      ]
+    },
+    {
+      "headline": "What the world’s biggest AI research conference reveals about the future of the field",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
+      "timestamp": "2026-12-04",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
       "headline": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
       "lang": "en",
       "source": "Nature briefing",
@@ -350,6 +297,59 @@
       "timestamp": "2026-12-03",
       "themes": [],
       "works": []
+    },
+    {
+      "headline": "Why AI alone can’t end language inequality in science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
+      "timestamp": "2026-12-04",
+      "themes": [
+        "ai",
+        "language",
+        "economy"
+      ],
+      "works": [
+        "revesso",
+        "still-silent-dance",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "plus-size",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "natura-morta",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "agon",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
     }
   ]
 }
