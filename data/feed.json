@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T07:38:53.215626+00:00",
-  "rotation_size": 17,
+  "generated_at": "2026-12-08T20:19:55.854792+00:00",
+  "rotation_size": 28,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,80 +11,131 @@
   ],
   "rotation": [
     {
-      "headline": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
+      "headline": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03964-6",
-      "timestamp": "2026-12-07",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08630",
+      "timestamp": "2026-12-08T05:00:00+00:00",
       "themes": [
-        "music"
+        "ai"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "sway-fune",
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
         "veto-l",
         "veto-a",
-        "aulos"
+        "ordinateur"
       ]
     },
     {
-      "headline": "How secret work by female programmers laid the foundations for computing",
+      "headline": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03963-7",
-      "timestamp": "2026-12-07",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08248",
+      "timestamp": "2026-12-08T05:00:00+00:00",
       "themes": [
-        "labor"
+        "language"
       ],
       "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Ancient islanders ferried wallabies across the open sea",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
-      "timestamp": "2026-12-03\nT02:50:00\nZ",
-      "themes": [
-        "water",
-        "heritage"
-      ],
-      "works": [
+        "revesso",
         "tracing",
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "aulos",
-        "flusso"
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
       ]
     },
     {
-      "headline": "The vaccine champion who filled a science void left by the US government",
+      "headline": "AI should free workers, not overburden them",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03738-0",
-      "timestamp": "2026-12-07",
+      "url": "https://www.nature.com/articles/d41586-026-04005-y",
+      "timestamp": "2026-12-08",
       "themes": [
-        "pandemic"
+        "ai"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
-      "headline": "The mathematician at the centre of the AI storm",
+      "headline": "Large language models cite what they can find and read",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08965",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "A universal log for medical AI",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03730-8",
-      "timestamp": "2026-12-07",
+      "url": "https://www.nature.com/articles/s41586-026-11510-7",
+      "timestamp": "2026-12-08",
       "themes": [
         "ai"
       ],
@@ -129,34 +180,115 @@
       ]
     },
     {
-      "headline": "Nine books to help shape your science career in 2027",
+      "headline": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04003-0",
-      "timestamp": "2026-12-07",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "This doctor is fighting the deadliest Ebola outbreak on record",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03735-3",
-      "timestamp": "2026-12-07",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08544",
+      "timestamp": "2026-12-08T05:00:00+00:00",
       "themes": [
-        "pandemic"
+        "language",
+        "ai"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "revesso",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
       ]
     },
     {
-      "headline": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "headline": "How secret work by female programmers laid the foundations for computing",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "timestamp": "2026-12-05",
+      "url": "https://www.nature.com/articles/d41586-026-03963-7",
+      "timestamp": "2026-12-07",
       "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08720",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08335",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "extraction",
         "ai"
       ],
       "works": [
@@ -185,36 +317,11 @@
       ]
     },
     {
-      "headline": "Opportunità di lavoro nell’arte e nella cultura da Comune di Cesena e Fondazione LAM, Università Tor Vergata, NABA, SMACH e Club Silencio",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/jobs/2026/12/lavoro-nellarte-cultura-opportunita-dicembre-2026/",
-      "timestamp": "2026-12-07T16:00:00+00:00",
-      "themes": [
-        "labor",
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "still-silent-dance",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "autarchic-iron",
-        "binding-or-not-binding",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "What’s going on with AI and Internet encryption?",
+      "headline": "We should plan for the possibility of AI suffering",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03989-x",
-      "timestamp": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-04006-x",
+      "timestamp": "2026-12-08",
       "themes": [
         "ai"
       ],
@@ -230,23 +337,27 @@
       ]
     },
     {
-      "headline": "Patti Smith e Soundwalk Collective portano alla Triennale di Milano un’esperienza tra suono, poesia e memoria",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/triennale-milano-correspondences-soundwalk-collective-patti-smith/",
-      "timestamp": "2026-12-07T12:00:00+00:00",
+      "headline": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08318",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Rewriting Your Own Draft: When and Why It Helps in Document-Level Translation",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08864",
+      "timestamp": "2026-12-08T05:00:00+00:00",
       "themes": [
-        "memory",
         "language"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
         "revesso",
-        "still-silent-dance",
         "tracing",
         "tressa",
-        "memory-foam",
         "cilindri-plexiglas",
         "progetto-generativo-unwritten",
         "lipogesture",
@@ -259,25 +370,247 @@
         "novellae",
         "ode-al-fallimento",
         "instant-soluble",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
         "ruet-moles-machina-mundi",
         "disoccupazione-suolo-pubblico",
         "soglie",
         "soft-hard",
-        "piedi",
         "nilanka",
         "io-nel-progetto-di-un-altro",
         "day-doesnt-know-night",
         "nice-to-meet-me",
         "pentagono",
         "lanterne",
-        "tanato",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Ancient islanders ferried wallabies across the open sea",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "timestamp": "2026-12-03\nT02:50:00\nZ",
+      "themes": [
+        "water",
+        "heritage"
+      ],
+      "works": [
+        "tracing",
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "aulos",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.09022",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "extraction",
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "È morto Frank Miller, l’uomo che ha rivoluzionato il fumetto",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/editoria/fumetti/2026/12/morto-fumettista-frank-miller/",
+      "timestamp": "2026-12-08T19:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Representing Text for Continuous Diffusion Language Models",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08555",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "After trial deaths, China doubles down on gene therapy",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/after-trial-deaths-china-doubles-down-gene-therapy",
+      "timestamp": "2026-12-08\nT11:05:00\nZ",
+      "themes": [
+        "dna",
+        "genetics"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08358",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "“Ogni composizione cambia da luogo a luogo”. Parla il sound artist che ha lavorato al Museo Novecento di Firenze",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/2026/12/mattia-barro-splendore-intervista/",
+      "timestamp": "2026-12-08T11:00:00+00:00",
+      "themes": [
+        "music"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "sway-fune",
+        "veto-l",
+        "veto-a",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08167",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "language",
+        "authorship"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
         "flusso",
         "conosci-no",
         "ordinateur"
@@ -307,6 +640,46 @@
       ]
     },
     {
+      "headline": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08326",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
       "headline": "NASA’s Roman telescope reveals its first sweeping views",
       "lang": "en",
       "source": "Science Magazine",
@@ -321,56 +694,83 @@
       ]
     },
     {
-      "headline": "This climate scientist provided cool guidance amid record heat",
+      "headline": "What LLM Agreement Can and Cannot Do for Grammatical Error Correction: Corpus Construction and Reference-Based Evaluation",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03731-7",
-      "timestamp": "2026-12-07",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08502",
+      "timestamp": "2026-12-08T05:00:00+00:00",
       "themes": [
-        "environment"
+        "ai"
       ],
       "works": [
-        "genofish",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "dynamic-equilibrium",
-        "small-root-plant-space",
-        "analog-ondograph",
-        "monument-unknown-animals",
-        "absorption",
-        "myim",
-        "pseudomonas-aeruginosa",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "natura-morta",
-        "seismic-noise"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
-      "headline": "La forza del secondo mercato e ritmi di vendita meno frenetici: ecco com’è andata Art Basel Miami Beach 2026",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/art-basel-miami-beach-2026/",
-      "timestamp": "2026-12-07T22:00:00+00:00",
+      "headline": "Socio-Technical Alignment of Language Models and Society",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.08754",
+      "timestamp": "2026-12-08T05:00:00+00:00",
       "themes": [
-        "economy"
+        "language"
       ],
       "works": [
-        "still-silent-dance",
-        "plus-size",
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
         "ode-al-fallimento",
         "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
+        "ruet-moles-machina-mundi",
         "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "natura-morta",
-        "agon"
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03977-1",
+      "timestamp": "2026-12-08",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     }
   ]
