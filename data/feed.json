@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T02:48:51.293012+00:00",
-  "rotation_size": 21,
+  "generated_at": "2026-12-13T17:28:43.564152+00:00",
+  "rotation_size": 17,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,107 +11,68 @@
   ],
   "rotation": [
     {
-      "headline": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04034-7",
-      "timestamp": "2026-12-10",
-      "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03956-6",
-      "timestamp": "2026-12-09",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Ecco perché la cultura dovrebbe essere al centro delle politiche per l’economia sociale",
+      "headline": "25 anni fa riapriva la Torre di Pisa: la storia del salvataggio raccontata dai suoi protagonisti",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/uncategorized/2026/12/economia-sociale-cultura/",
-      "timestamp": "2026-12-12T11:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/torre-di-pisa-25-anni-riapertura-podcast-chora-media/",
+      "timestamp": "2026-12-13T08:00:00+00:00",
       "themes": [
-        "economy"
+        "memory"
       ],
       "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
         "still-silent-dance",
-        "plus-size",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "natura-morta",
-        "agon"
-      ]
-    },
-    {
-      "headline": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
-      "timestamp": "2026-12-11\nT12:41:00\nZ",
-      "themes": [
-        "dna",
-        "heritage"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
         "tracing",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
       ]
     },
     {
-      "headline": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "headline": "Tracking microplastics in wild ecosystems",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04063-2",
-      "timestamp": "2026-12-10",
+      "url": "https://www.nature.com/articles/d41586-026-03691-y",
+      "timestamp": "2026-12-11",
       "themes": [
-        "ai"
+        "surveillance"
       ],
       "works": [
-        "revesso",
+        "tressa",
         "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
+        "stoffe",
+        "tote",
+        "infiltr-azioni",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "bluemoon-operation",
+        "hidden-in-plain-sight",
+        "myim",
+        "soglie",
+        "clothing",
+        "piedi",
         "io-nel-progetto-di-un-altro",
         "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "conosci-no"
       ]
     },
     {
@@ -193,15 +154,6 @@
       ]
     },
     {
-      "headline": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04030-x",
-      "timestamp": "2026-12-10",
-      "themes": [],
-      "works": []
-    },
-    {
       "headline": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
       "lang": "en",
       "source": "Nature briefing",
@@ -222,35 +174,13 @@
       ]
     },
     {
-      "headline": "Southern Ocean nears ominous shell-dissolving threshold",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-      "timestamp": "2026-12-11\nT03:18:00\nZ",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "headline": "Know your Santa Claws from your ski jumps? Take <i>Nature</i>’s festive science quiz",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04029-4",
-      "timestamp": "2026-12-09",
-      "themes": [
-        "heritage"
-      ],
-      "works": [
-        "tracing",
-        "aulos"
-      ]
+      "url": "https://www.nature.com/articles/d41586-026-03855-w",
+      "timestamp": "2026-12-10",
+      "themes": [],
+      "works": []
     },
     {
       "headline": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
@@ -273,192 +203,11 @@
       ]
     },
     {
-      "headline": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation",
-      "timestamp": "2026-12-10\nT06:00:00\nZ",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Briefing Chat: Live from the world’s biggest AI conference",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04071-2",
-      "timestamp": "2026-12-11",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Dove la ruralità immagina il futuro. In Campania apre il MAOCC, nuovo museo tra arte e memoria",
+      "headline": "I dimenticati dell’arte. La storia dello scrittore Ugo Riccarelli",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/maocc-museo-archivio-officina-contemporaneo-avellino-valle-caudina/",
-      "timestamp": "2026-12-12T10:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Ancient DNA traces the origins of European dog breeds",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03619-6",
-      "timestamp": "2026-12-09",
-      "themes": [
-        "dna",
-        "heritage"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "tracing",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "Tracking microplastics in wild ecosystems",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03691-y",
-      "timestamp": "2026-12-11",
-      "themes": [
-        "surveillance"
-      ],
-      "works": [
-        "tressa",
-        "occhi-eye-code-agency",
-        "stoffe",
-        "tote",
-        "infiltr-azioni",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "bluemoon-operation",
-        "hidden-in-plain-sight",
-        "myim",
-        "soglie",
-        "clothing",
-        "piedi",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "conosci-no"
-      ]
-    },
-    {
-      "headline": "Scuole, case, spazi per il lavoro e una stazione. I finalisti del premio nazionale sull’architettura in legno",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/architettura/2026/12/premio-architettura-legno-klimahouse-bolzano/",
-      "timestamp": "2026-12-12T12:00:00+00:00",
-      "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Milano tributa una grande mostra-omaggio a Oriana Fallaci ed espone il suo archivio",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/12/oriana-fallaci-milano-mostra/",
-      "timestamp": "2026-12-12T17:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "How humpback whales beat the heat in tropical waters",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03995-z",
-      "timestamp": "2026-12-11",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "In sala c’è il film sul processo che cambiò la storia dell’aborto in Francia",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/caso-marie-claire-film-aborto-clandestino-processo/",
-      "timestamp": "2026-12-12T21:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/scrittore-ugo-riccarelli/",
+      "timestamp": "2026-12-13T15:00:00+00:00",
       "themes": [
         "memory"
       ],
@@ -508,6 +257,170 @@
         "veto-l",
         "veto-a",
         "ordinateur"
+      ]
+    },
+    {
+      "headline": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
+      "timestamp": "2026-12-11\nT12:41:00\nZ",
+      "themes": [
+        "dna",
+        "heritage"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "tracing",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04063-2",
+      "timestamp": "2026-12-10",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04029-4",
+      "timestamp": "2026-12-09",
+      "themes": [
+        "heritage"
+      ],
+      "works": [
+        "tracing",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03956-6",
+      "timestamp": "2026-12-09",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Watch the world’s fastest swimming bacterium in action",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/watch-world-s-fastest-swimming-bacterium-action",
+      "timestamp": "2026-12-11\nT04:55:00\nZ",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04034-7",
+      "timestamp": "2026-12-10",
+      "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Briefing Chat: Live from the world’s biggest AI conference",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2",
+      "timestamp": "2026-12-11",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Ancient DNA traces the origins of European dog breeds",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03619-6",
+      "timestamp": "2026-12-09",
+      "themes": [
+        "dna",
+        "heritage"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "tracing",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Southern Ocean nears ominous shell-dissolving threshold",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "timestamp": "2026-12-11\nT03:18:00\nZ",
+      "themes": [
+        "water"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
       ]
     }
   ]
