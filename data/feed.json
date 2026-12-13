@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:01:08.264052+00:00",
-  "rotation_size": 20,
+  "generated_at": "2026-12-13T02:48:51.293012+00:00",
+  "rotation_size": 21,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,58 +11,28 @@
   ],
   "rotation": [
     {
-      "headline": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "headline": "I work with an astronaut on Earth-bound research — perhaps you could, too",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03914-2",
-      "timestamp": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-04034-7",
+      "timestamp": "2026-12-10",
       "themes": [
-        "ai"
+        "labor"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
       ]
     },
     {
-      "headline": "Tracking microplastics in wild ecosystems",
+      "headline": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03691-y",
-      "timestamp": "2026-12-11",
-      "themes": [
-        "surveillance"
-      ],
-      "works": [
-        "tressa",
-        "occhi-eye-code-agency",
-        "stoffe",
-        "tote",
-        "infiltr-azioni",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "bluemoon-operation",
-        "hidden-in-plain-sight",
-        "myim",
-        "soglie",
-        "clothing",
-        "piedi",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "conosci-no"
-      ]
-    },
-    {
-      "headline": "Daily briefing: How much water does AI really consume?",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04049-0",
+      "url": "https://www.nature.com/articles/d41586-026-03956-6",
       "timestamp": "2026-12-09",
       "themes": [
         "ai"
@@ -79,21 +49,69 @@
       ]
     },
     {
-      "headline": "Celtics Beat Spurs for NBA Cup Bracket Championship , Full Box Score Player Stats & Highlights",
-      "lang": "en",
-      "source": "bleacherreport.com",
-      "url": "https://bleacherreport.com/articles/25544205-celtics-beat-spurs-nba-cup-bracket-championship-full-box-score-player-stats-highlights",
-      "timestamp": "2026-12-12T08:30:00+00:00",
+      "headline": "Ecco perché la cultura dovrebbe essere al centro delle politiche per l’economia sociale",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/uncategorized/2026/12/economia-sociale-cultura/",
+      "timestamp": "2026-12-12T11:00:00+00:00",
       "themes": [
-        "music"
+        "economy"
+      ],
+      "works": [
+        "still-silent-dance",
+        "plus-size",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "natura-morta",
+        "agon"
+      ]
+    },
+    {
+      "headline": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
+      "timestamp": "2026-12-11\nT12:41:00\nZ",
+      "themes": [
+        "dna",
+        "heritage"
       ],
       "works": [
         "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
+        "genofish",
+        "tracing",
         "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04063-2",
+      "timestamp": "2026-12-10",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
         "veto-l",
         "veto-a",
-        "aulos"
+        "ordinateur"
       ]
     },
     {
@@ -175,45 +193,63 @@
       ]
     },
     {
-      "headline": "Ancient DNA traces the origins of European dog breeds",
+      "headline": "What the world’s fastest growing bacteria are teaching biologists about evolution",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03619-6",
-      "timestamp": "2026-12-09",
-      "themes": [
-        "dna",
-        "heritage"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "tracing",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
+      "url": "https://www.nature.com/articles/d41586-026-04030-x",
+      "timestamp": "2026-12-10",
+      "themes": [],
+      "works": []
     },
     {
-      "headline": "Il logo del Festival di Sanremo in un attimo si è infilato nell’immaginario collettivo",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/sanremo77-festival-marcello-maloberti-logo/",
-      "timestamp": "2026-12-12T07:31:29+00:00",
+      "headline": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "timestamp": "2026-12-11",
       "themes": [
-        "collective"
+        "ai"
       ],
       "works": [
         "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Southern Ocean nears ominous shell-dissolving threshold",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "timestamp": "2026-12-11\nT03:18:00\nZ",
+      "themes": [
+        "water"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04029-4",
+      "timestamp": "2026-12-09",
+      "themes": [
+        "heritage"
+      ],
+      "works": [
+        "tracing",
+        "aulos"
       ]
     },
     {
@@ -237,26 +273,32 @@
       ]
     },
     {
-      "headline": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "headline": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
-      "timestamp": "2026-12-11\nT12:41:00\nZ",
+      "url": "https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation",
+      "timestamp": "2026-12-10\nT06:00:00\nZ",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Briefing Chat: Live from the world’s biggest AI conference",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2",
+      "timestamp": "2026-12-11",
       "themes": [
-        "dna",
-        "heritage"
+        "ai"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "tracing",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
@@ -297,161 +339,62 @@
       ]
     },
     {
-      "headline": "Apre a Torino la nuova mega Biblioteca Centrale: tre giorni di festa tra musica elettronica e giochi di luce. Le foto",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/2026/12/nuova-biblioteca-centrale-torino/",
-      "timestamp": "2026-12-11T20:00:00+00:00",
-      "themes": [
-        "music"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "sway-fune",
-        "veto-l",
-        "veto-a",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "headline": "Ancient DNA traces the origins of European dog breeds",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04063-2",
-      "timestamp": "2026-12-10",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "The maggot makes the Malbec",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03991-3",
-      "timestamp": "2026-12-10",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Briefing Chat: Live from the world’s biggest AI conference",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04071-2",
-      "timestamp": "2026-12-11",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04029-4",
+      "url": "https://www.nature.com/articles/d41586-026-03619-6",
       "timestamp": "2026-12-09",
       "themes": [
+        "dna",
         "heritage"
       ],
       "works": [
+        "dna-dance-needs-action",
+        "genofish",
         "tracing",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
         "aulos"
       ]
     },
     {
-      "headline": "Il mercato dell’arte si è ripreso e Christie’s si prepara a chiudere il suo miglior anno di sempre",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/christies-fatturato-2026-85-miliardi-dollari/",
-      "timestamp": "2026-12-11T17:30:00+00:00",
-      "themes": [
-        "economy"
-      ],
-      "works": [
-        "still-silent-dance",
-        "plus-size",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "natura-morta",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Southern Ocean nears ominous shell-dissolving threshold",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-      "timestamp": "2026-12-11\nT03:18:00\nZ",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
+      "headline": "Tracking microplastics in wild ecosystems",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03956-6",
-      "timestamp": "2026-12-09",
+      "url": "https://www.nature.com/articles/d41586-026-03691-y",
+      "timestamp": "2026-12-11",
       "themes": [
-        "ai"
+        "surveillance"
       ],
       "works": [
-        "revesso",
+        "tressa",
         "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
+        "stoffe",
+        "tote",
+        "infiltr-azioni",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "bluemoon-operation",
+        "hidden-in-plain-sight",
+        "myim",
+        "soglie",
+        "clothing",
+        "piedi",
         "io-nel-progetto-di-un-altro",
         "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "conosci-no"
       ]
     },
     {
-      "headline": "Ecco come Cesare Cremonini assieme agli architetti di Giò Forma hanno ridisegnato lo spazio del concerto",
+      "headline": "Scuole, case, spazi per il lavoro e una stazione. I finalisti del premio nazionale sull’architettura in legno",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/musica/2026/12/concerto-cesare-cremonini-torino-palco-gio-forma/",
-      "timestamp": "2026-12-12T08:00:00+00:00",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04034-7",
-      "timestamp": "2026-12-10",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/premio-architettura-legno-klimahouse-bolzano/",
+      "timestamp": "2026-12-12T12:00:00+00:00",
       "themes": [
         "labor"
       ],
@@ -462,6 +405,109 @@
         "repubblica-del-fare",
         "lumpenwringer",
         "agon"
+      ]
+    },
+    {
+      "headline": "Milano tributa una grande mostra-omaggio a Oriana Fallaci ed espone il suo archivio",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/2026/12/oriana-fallaci-milano-mostra/",
+      "timestamp": "2026-12-12T17:00:00+00:00",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "How humpback whales beat the heat in tropical waters",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03995-z",
+      "timestamp": "2026-12-11",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "In sala c’è il film sul processo che cambiò la storia dell’aborto in Francia",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/caso-marie-claire-film-aborto-clandestino-processo/",
+      "timestamp": "2026-12-12T21:00:00+00:00",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "Daily briefing: How much water does AI really consume?",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04049-0",
+      "timestamp": "2026-12-09",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     }
   ]
