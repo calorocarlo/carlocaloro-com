@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:05:39.141375+00:00",
-  "rotation_size": 17,
+  "generated_at": "2026-12-16T12:20:38.104078+00:00",
+  "rotation_size": 16,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,119 +11,11 @@
   ],
   "rotation": [
     {
-      "headline": "Briefing Chat: Live from the world’s biggest AI conference",
+      "headline": "AI data centres must account for seasonal water stress",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04071-2",
-      "timestamp": "2026-12-11",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "<cite>Nature</cite> retracts Chinese gene-editing paper linked to girl’s death",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
-      "timestamp": "2026-12-15\nT06:10:00\nZ",
-      "themes": [
-        "dna"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03914-2",
-      "timestamp": "2026-12-11",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Reflections on the work of J. J. Thomson, who discovered electrons",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "url": "https://www.nature.com/articles/d41586-026-04087-8",
       "timestamp": "2026-12-15",
-      "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
-      "timestamp": "2026-12-15\nT11:05:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11514-3",
-      "timestamp": "2026-12-15",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Is mathematics solved? How AI took over a field in four years",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04090-z",
-      "timestamp": "2026-12-14",
       "themes": [
         "ai"
       ],
@@ -145,8 +37,8 @@
       "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
       "timestamp": "2026-12-15\nT11:20:00\nZ",
       "themes": [
-        "heritage",
-        "earth"
+        "earth",
+        "heritage"
       ],
       "works": [
         "tracing",
@@ -162,40 +54,11 @@
       ]
     },
     {
-      "headline": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04069-w",
-      "timestamp": "2026-12-15",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Evidence that we age in ‘bursts’ may be a statistical illusion",
+      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
-      "timestamp": "2026-12-15\nT04:15:00\nZ",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "How I’m using AI to help biologists reinvent discovery",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04040-9",
-      "timestamp": "2026-12-15",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "timestamp": "2026-12-15\nT01:23:00\nZ",
       "themes": [
         "ai"
       ],
@@ -232,6 +95,37 @@
       ]
     },
     {
+      "headline": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "timestamp": "2026-12-15",
+      "themes": [
+        "pandemic",
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "pseudomonas-aeruginosa",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "First all-white adult panda spotted in wild",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild",
+      "timestamp": "2026-12-14\nT03:10:00\nZ",
+      "themes": [],
+      "works": []
+    },
+    {
       "headline": "Is biology AI’s biggest challenge?",
       "lang": "en",
       "source": "Nature briefing",
@@ -252,11 +146,119 @@
       ]
     },
     {
-      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "headline": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "timestamp": "2026-12-15",
+      "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Is mathematics solved? How AI took over a field in four years",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04090-z",
+      "timestamp": "2026-12-14",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "<cite>Nature</cite> retracts Chinese gene-editing paper linked to girl’s death",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
-      "timestamp": "2026-12-15\nT01:23:00\nZ",
+      "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
+      "timestamp": "2026-12-15\nT06:10:00\nZ",
+      "themes": [
+        "dna"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Briefing Chat: Live from the world’s biggest AI conference",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2",
+      "timestamp": "2026-12-11",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "How humpback whales beat the heat in tropical waters",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03995-z",
+      "timestamp": "2026-12-11",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "How I’m using AI to help biologists reinvent discovery",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "timestamp": "2026-12-15",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
+      "timestamp": "2026-12-15\nT11:05:00\nZ",
       "themes": [
         "ai"
       ],
@@ -292,32 +294,10 @@
       ]
     },
     {
-      "headline": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "headline": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04086-9",
-      "timestamp": "2026-12-15",
-      "themes": [
-        "ai",
-        "pandemic"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "pseudomonas-aeruginosa",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "AI data centres must account for seasonal water stress",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04087-8",
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
       "timestamp": "2026-12-15",
       "themes": [
         "ai"
