@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T12:20:38.104078+00:00",
-  "rotation_size": 16,
+  "generated_at": "2026-12-16T21:42:19.274369+00:00",
+  "rotation_size": 13,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,23 +11,17 @@
   ],
   "rotation": [
     {
-      "headline": "AI data centres must account for seasonal water stress",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04087-8",
-      "timestamp": "2026-12-15",
+      "headline": "Raccontare Gaza senza mostrare la guerra. Intervista ai registi del commovente corto “Qahwa Sada”",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/corto-animato-gaza-qahwa-sada/",
+      "timestamp": "2026-12-16T21:00:00+00:00",
       "themes": [
-        "ai"
+        "war"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "be-prepared-be-safe",
+        "maglioni-bianchi"
       ]
     },
     {
@@ -54,6 +48,28 @@
       ]
     },
     {
+      "headline": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03955-7",
+      "timestamp": "2026-12-16",
+      "themes": [
+        "genetics",
+        "dna"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
       "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
       "lang": "en",
       "source": "Science Magazine",
@@ -74,41 +90,32 @@
       ]
     },
     {
-      "headline": "CRISPR was meant to transform medicine. What’s holding it back?",
+      "headline": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04036-5",
-      "timestamp": "2026-12-15",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+      "timestamp": "2026-12-16\nT01:45:42\nZ",
       "themes": [
-        "genetics"
+        "heritage"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
+        "tracing",
         "aulos"
       ]
     },
     {
-      "headline": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "headline": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04086-9",
-      "timestamp": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-04044-5",
+      "timestamp": "2026-12-16",
       "themes": [
-        "pandemic",
         "ai"
       ],
       "works": [
         "revesso",
         "occhi-eye-code-agency",
         "progetto-generativo-unwritten",
-        "pseudomonas-aeruginosa",
         "io-nel-progetto-di-un-altro",
         "nice-to-meet-me",
         "veto-l",
@@ -117,78 +124,66 @@
       ]
     },
     {
-      "headline": "First all-white adult panda spotted in wild",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild",
-      "timestamp": "2026-12-14\nT03:10:00\nZ",
+      "headline": "Dalle avanguardie artistiche alle culture underground. 10 libri da leggere (e regalare!)",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/editoria/2026/12/novita-editoriali-dicembre-2026/",
+      "timestamp": "2026-12-16T15:00:00+00:00",
       "themes": [],
       "works": []
     },
     {
-      "headline": "Is biology AI’s biggest challenge?",
+      "headline": "An atlas of connections in the mouse brain at a single-neuron resolution",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03979-z",
-      "timestamp": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-03690-z",
+      "timestamp": "2026-12-16",
       "themes": [
-        "ai"
+        "neural"
       ],
       "works": [
         "revesso",
-        "occhi-eye-code-agency",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
         "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
         "veto-l",
-        "veto-a",
-        "ordinateur"
+        "veto-a"
       ]
     },
     {
-      "headline": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "headline": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03728-2",
-      "timestamp": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-03856-9",
+      "timestamp": "2026-12-16",
       "themes": [
-        "labor"
+        "water"
       ],
       "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
       ]
     },
     {
-      "headline": "Is mathematics solved? How AI took over a field in four years",
+      "headline": "A mysterious mutational signature in humans arises from resolving DNA damage",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04090-z",
-      "timestamp": "2026-12-14",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "<cite>Nature</cite> retracts Chinese gene-editing paper linked to girl’s death",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
-      "timestamp": "2026-12-15\nT06:10:00\nZ",
+      "url": "https://www.nature.com/articles/d41586-026-03936-w",
+      "timestamp": "2026-12-16",
       "themes": [
         "dna"
       ],
@@ -205,113 +200,62 @@
       ]
     },
     {
-      "headline": "Briefing Chat: Live from the world’s biggest AI conference",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04071-2",
-      "timestamp": "2026-12-11",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "How humpback whales beat the heat in tropical waters",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03995-z",
-      "timestamp": "2026-12-11",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "How I’m using AI to help biologists reinvent discovery",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04040-9",
-      "timestamp": "2026-12-15",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
+      "headline": "Cryptographers sound alarm as AI firms limit access to frontier models",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
-      "timestamp": "2026-12-15\nT11:05:00\nZ",
+      "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
+      "timestamp": "2026-12-16\nT02:25:00\nZ",
       "themes": [
-        "ai"
+        "ai",
+        "preparedness"
       ],
       "works": [
+        "be-prepared-be-safe",
         "revesso",
         "occhi-eye-code-agency",
+        "stoffe",
         "progetto-generativo-unwritten",
+        "signum-monitorium",
         "io-nel-progetto-di-un-altro",
         "nice-to-meet-me",
         "veto-l",
         "veto-a",
+        "seismic-noise",
         "ordinateur"
       ]
     },
     {
-      "headline": "Daily briefing: What we learnt at the biggest AI conference in the world",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04108-6",
-      "timestamp": "2026-12-14",
+      "headline": "Dalla Siberia a Napoli. La dj che trasforma in musica il rumore del mare: intervista ad Anfisa Letyago",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/anfisa-letyago-intervista-ep-anteprima-videoclip/",
+      "timestamp": "2026-12-16T17:57:19+00:00",
       "themes": [
-        "ai"
+        "water",
+        "music"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "sway-fune",
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
         "veto-l",
         "veto-a",
-        "ordinateur"
+        "aulos",
+        "flusso"
       ]
     },
     {
-      "headline": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+      "headline": "Europe embarks on human spaceflight programme in ‘historic’ move",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04069-w",
-      "timestamp": "2026-12-15",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
+      "url": "https://www.nature.com/articles/d41586-026-04137-1",
+      "timestamp": "2026-12-16",
+      "themes": [],
+      "works": []
     }
   ]
 }
