@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T02:18:56.132971+00:00",
-  "rotation_size": 13,
+  "generated_at": "2026-12-17T09:41:28.643989+00:00",
+  "rotation_size": 14,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,25 +11,24 @@
   ],
   "rotation": [
     {
-      "headline": "Earth’s ancient magnetic field was nearly as strong as today’s",
+      "headline": "Gene therapy improves signs of a severe genetic form of autism in animal models",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
-      "timestamp": "2026-12-15\nT11:20:00\nZ",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03955-7",
+      "timestamp": "2026-12-16",
       "themes": [
-        "earth",
-        "heritage"
+        "genetics",
+        "dna"
       ],
       "works": [
-        "tracing",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "small-root-plant-space",
-        "analog-ondograph",
-        "ruet-moles-machina-mundi",
-        "seismic-noise",
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
         "aulos"
       ]
     },
@@ -54,17 +53,24 @@
       ]
     },
     {
-      "headline": "Raccontare Gaza senza mostrare la guerra. Intervista ai registi del commovente corto “Qahwa Sada”",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/corto-animato-gaza-qahwa-sada/",
-      "timestamp": "2026-12-16T21:00:00+00:00",
+      "headline": "Gene-editing animal study retracted following death of child",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "timestamp": "2026-12-17",
       "themes": [
-        "war"
+        "dna"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
       ]
     },
     {
@@ -97,17 +103,72 @@
       ]
     },
     {
-      "headline": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
+      "headline": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03856-9",
+      "timestamp": "2026-12-16",
+      "themes": [
+        "water"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "Earth’s ancient magnetic field was nearly as strong as today’s",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
-      "timestamp": "2026-12-16\nT01:45:42\nZ",
+      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+      "timestamp": "2026-12-15\nT11:20:00\nZ",
       "themes": [
+        "earth",
         "heritage"
       ],
       "works": [
         "tracing",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "small-root-plant-space",
+        "analog-ondograph",
+        "ruet-moles-machina-mundi",
+        "seismic-noise",
         "aulos"
+      ]
+    },
+    {
+      "headline": "Our favorite online news stories of 2026",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/our-favorite-online-news-stories-2026",
+      "timestamp": "2026-12-16\nT10:50:00\nZ",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "timestamp": "2026-12-15\nT01:23:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
@@ -129,54 +190,6 @@
         "laniccia",
         "apaf1-bcl2",
         "aulos"
-      ]
-    },
-    {
-      "headline": "Why we need a science of selection",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04043-6",
-      "timestamp": "2026-12-16",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Gene therapy improves signs of a severe genetic form of autism in animal models",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03955-7",
-      "timestamp": "2026-12-16",
-      "themes": [
-        "genetics",
-        "dna"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03856-9",
-      "timestamp": "2026-12-16",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
       ]
     },
     {
@@ -229,33 +242,41 @@
       ]
     },
     {
-      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "headline": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
-      "timestamp": "2026-12-15\nT01:23:00\nZ",
+      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+      "timestamp": "2026-12-16\nT01:45:42\nZ",
       "themes": [
-        "ai"
+        "heritage"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "tracing",
+        "aulos"
       ]
     },
     {
-      "headline": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+      "headline": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03861-y",
+      "url": "https://www.nature.com/articles/d41586-026-04104-w",
       "timestamp": "2026-12-16",
       "themes": [],
       "works": []
+    },
+    {
+      "headline": "Raccontare Gaza senza mostrare la guerra. Intervista ai registi del commovente corto “Qahwa Sada”",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/corto-animato-gaza-qahwa-sada/",
+      "timestamp": "2026-12-16T21:00:00+00:00",
+      "themes": [
+        "war"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi"
+      ]
     }
   ]
 }
