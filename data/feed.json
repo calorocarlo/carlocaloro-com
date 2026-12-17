@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:42:19.274369+00:00",
+  "generated_at": "2026-12-17T02:18:56.132971+00:00",
   "rotation_size": 13,
   "silence_phrases": [
     "the world is silent on this archive for now",
@@ -10,20 +10,6 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
-    {
-      "headline": "Raccontare Gaza senza mostrare la guerra. Intervista ai registi del commovente corto “Qahwa Sada”",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/corto-animato-gaza-qahwa-sada/",
-      "timestamp": "2026-12-16T21:00:00+00:00",
-      "themes": [
-        "war"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
-      ]
-    },
     {
       "headline": "Earth’s ancient magnetic field was nearly as strong as today’s",
       "lang": "en",
@@ -48,62 +34,6 @@
       ]
     },
     {
-      "headline": "Gene therapy improves signs of a severe genetic form of autism in animal models",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03955-7",
-      "timestamp": "2026-12-16",
-      "themes": [
-        "genetics",
-        "dna"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
-      "timestamp": "2026-12-15\nT01:23:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
-      "timestamp": "2026-12-16\nT01:45:42\nZ",
-      "themes": [
-        "heritage"
-      ],
-      "works": [
-        "tracing",
-        "aulos"
-      ]
-    },
-    {
       "headline": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
       "lang": "en",
       "source": "Nature briefing",
@@ -124,13 +54,18 @@
       ]
     },
     {
-      "headline": "Dalle avanguardie artistiche alle culture underground. 10 libri da leggere (e regalare!)",
+      "headline": "Raccontare Gaza senza mostrare la guerra. Intervista ai registi del commovente corto “Qahwa Sada”",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/editoria/2026/12/novita-editoriali-dicembre-2026/",
-      "timestamp": "2026-12-16T15:00:00+00:00",
-      "themes": [],
-      "works": []
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/corto-animato-gaza-qahwa-sada/",
+      "timestamp": "2026-12-16T21:00:00+00:00",
+      "themes": [
+        "war"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi"
+      ]
     },
     {
       "headline": "An atlas of connections in the mouse brain at a single-neuron resolution",
@@ -162,20 +97,17 @@
       ]
     },
     {
-      "headline": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+      "headline": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03856-9",
-      "timestamp": "2026-12-16",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+      "timestamp": "2026-12-16\nT01:45:42\nZ",
       "themes": [
-        "water"
+        "heritage"
       ],
       "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
+        "tracing",
+        "aulos"
       ]
     },
     {
@@ -200,14 +132,62 @@
       ]
     },
     {
+      "headline": "Why we need a science of selection",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04043-6",
+      "timestamp": "2026-12-16",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03955-7",
+      "timestamp": "2026-12-16",
+      "themes": [
+        "genetics",
+        "dna"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03856-9",
+      "timestamp": "2026-12-16",
+      "themes": [
+        "water"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
+      ]
+    },
+    {
       "headline": "Cryptographers sound alarm as AI firms limit access to frontier models",
       "lang": "en",
       "source": "Science Magazine",
       "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
       "timestamp": "2026-12-16\nT02:25:00\nZ",
       "themes": [
-        "ai",
-        "preparedness"
+        "preparedness",
+        "ai"
       ],
       "works": [
         "be-prepared-be-safe",
@@ -249,10 +229,30 @@
       ]
     },
     {
-      "headline": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "timestamp": "2026-12-15\nT01:23:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04137-1",
+      "url": "https://www.nature.com/articles/d41586-026-03861-y",
       "timestamp": "2026-12-16",
       "themes": [],
       "works": []
