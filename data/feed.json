@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:41:28.643989+00:00",
-  "rotation_size": 14,
+  "generated_at": "2026-12-17T16:30:44.800713+00:00",
+  "rotation_size": 15,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,13 +11,37 @@
   ],
   "rotation": [
     {
-      "headline": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+      "headline": "Cryptographers sound alarm as AI firms limit access to frontier models",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
+      "timestamp": "2026-12-16\nT02:25:00\nZ",
+      "themes": [
+        "ai",
+        "preparedness"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "revesso",
+        "occhi-eye-code-agency",
+        "stoffe",
+        "progetto-generativo-unwritten",
+        "signum-monitorium",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "seismic-noise",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Gene-editing animal study retracted following death of child",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03955-7",
-      "timestamp": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "timestamp": "2026-12-17",
       "themes": [
-        "genetics",
         "dna"
       ],
       "works": [
@@ -53,24 +77,60 @@
       ]
     },
     {
-      "headline": "Gene-editing animal study retracted following death of child",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04134-4",
-      "timestamp": "2026-12-17",
+      "headline": "Sotheby’s chiuderà il 2026 a $9,7 miliardi: è il miglior risultato nella storia della casa d’aste",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/professioni-e-professionisti/2026/12/sothebys-chiusura-2026-crescita-9-miliardi/",
+      "timestamp": "2026-12-17T12:00:00+00:00",
       "themes": [
-        "dna"
+        "memory"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "timestamp": "2026-12-17",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
@@ -103,72 +163,26 @@
       ]
     },
     {
-      "headline": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03856-9",
-      "timestamp": "2026-12-16",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "Earth’s ancient magnetic field was nearly as strong as today’s",
+      "headline": "Human pathogen takes ‘violent’ approach to invading our cellular command centers",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
-      "timestamp": "2026-12-15\nT11:20:00\nZ",
-      "themes": [
-        "earth",
-        "heritage"
-      ],
-      "works": [
-        "tracing",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "small-root-plant-space",
-        "analog-ondograph",
-        "ruet-moles-machina-mundi",
-        "seismic-noise",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "Our favorite online news stories of 2026",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/our-favorite-online-news-stories-2026",
-      "timestamp": "2026-12-16\nT10:50:00\nZ",
+      "url": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
+      "timestamp": "2026-12-16\nT04:00:00\nZ",
       "themes": [],
       "works": []
     },
     {
-      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
-      "timestamp": "2026-12-15\nT01:23:00\nZ",
+      "headline": "Raccontare Gaza senza mostrare la guerra. Intervista ai registi del commovente corto “Qahwa Sada”",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/corto-animato-gaza-qahwa-sada/",
+      "timestamp": "2026-12-16T21:00:00+00:00",
       "themes": [
-        "ai"
+        "war"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "be-prepared-be-safe",
+        "maglioni-bianchi"
       ]
     },
     {
@@ -193,52 +207,94 @@
       ]
     },
     {
-      "headline": "Cryptographers sound alarm as AI firms limit access to frontier models",
+      "headline": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
-      "timestamp": "2026-12-16\nT02:25:00\nZ",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03856-9",
+      "timestamp": "2026-12-16",
       "themes": [
-        "preparedness",
-        "ai"
+        "water"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "revesso",
-        "occhi-eye-code-agency",
-        "stoffe",
-        "progetto-generativo-unwritten",
-        "signum-monitorium",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "seismic-noise",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Dalla Siberia a Napoli. La dj che trasforma in musica il rumore del mare: intervista ad Anfisa Letyago",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/musica/2026/12/anfisa-letyago-intervista-ep-anteprima-videoclip/",
-      "timestamp": "2026-12-16T17:57:19+00:00",
-      "themes": [
-        "water",
-        "music"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "sway-fune",
         "analog-ondograph",
         "absorption",
         "signum-monitorium",
         "deepest-point-tiber",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "timestamp": "2026-12-15\nT01:23:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
         "veto-l",
         "veto-a",
-        "aulos",
-        "flusso"
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Earth’s ancient magnetic field was nearly as strong as today’s",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+      "timestamp": "2026-12-15\nT11:20:00\nZ",
+      "themes": [
+        "heritage",
+        "earth"
+      ],
+      "works": [
+        "tracing",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "small-root-plant-space",
+        "analog-ondograph",
+        "ruet-moles-machina-mundi",
+        "seismic-noise",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Per la settimana di Natale su Sky Arte una “maratona” sui Dieci Comandamenti",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/sky-arte-maratona-dieci-comandamenti/",
+      "timestamp": "2026-12-17T10:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03955-7",
+      "timestamp": "2026-12-16",
+      "themes": [
+        "dna",
+        "genetics"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
       ]
     },
     {
@@ -253,29 +309,6 @@
       "works": [
         "tracing",
         "aulos"
-      ]
-    },
-    {
-      "headline": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04104-w",
-      "timestamp": "2026-12-16",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Raccontare Gaza senza mostrare la guerra. Intervista ai registi del commovente corto “Qahwa Sada”",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/corto-animato-gaza-qahwa-sada/",
-      "timestamp": "2026-12-16T21:00:00+00:00",
-      "themes": [
-        "war"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
       ]
     }
   ]
