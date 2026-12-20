@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T22:59:01.687746+00:00",
-  "rotation_size": 15,
+  "generated_at": "2026-12-20T01:52:12.329934+00:00",
+  "rotation_size": 14,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,122 +11,10 @@
   ],
   "rotation": [
     {
-      "headline": "<em>Science</em>’s 2026 Breakthrough of the Year: AI transforms math",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/breakthrough-2026",
-      "timestamp": "2026-12-17\nT02:00:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Riapre il Duomo dell’Aquila dopo 17 anni dal terremoto",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/architettura/2026/12/duomo-dellaquila-riapertura-terremoto-2009/",
-      "timestamp": "2026-12-19T22:00:00+00:00",
-      "themes": [
-        "seismic"
-      ],
-      "works": [
-        "analog-ondograph",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "headline": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04106-8",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "New brain-stimulation approach could create richer visual experiences for blind people",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
-      "timestamp": "2026-12-17\nT04:55:00\nZ",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
-      ]
-    },
-    {
-      "headline": "Briefing Chat: What's in store for AI in 2027?",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04172-y",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "A mischievous mathematician creates physical objects that defy intuition",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
-      "timestamp": "2026-12-18\nT04:30:00\nZ",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
       "timestamp": "2026-12-17",
       "themes": [
         "ai"
@@ -161,11 +49,108 @@
       ]
     },
     {
-      "headline": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "headline": "<em>Science</em>’s 2026 Breakthrough of the Year: AI transforms math",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
-      "timestamp": "2026-12-18\nT02:50:00\nZ",
+      "url": "https://www.science.org/content/article/breakthrough-2026",
+      "timestamp": "2026-12-17\nT02:00:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+      "timestamp": "2026-12-18\nT03:30:00\nZ",
+      "themes": [
+        "water",
+        "migration"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "nilanka",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "Gene-editing animal study retracted following death of child",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "timestamp": "2026-12-17",
+      "themes": [
+        "dna"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "L’artista italo-russo figlio di un partigiano italiano. La riscoperta dell’archivio di Gino Sinigaglia",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/artista-gino-sinigaglia-russia-archivio/",
+      "timestamp": "2026-12-19T13:00:00+00:00",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "timestamp": "2026-12-18",
       "themes": [
         "ai"
       ],
@@ -221,11 +206,11 @@
       ]
     },
     {
-      "headline": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+      "headline": "Briefing Chat: What's in store for AI in 2027?",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04156-y",
-      "timestamp": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "timestamp": "2026-12-18",
       "themes": [
         "ai"
       ],
@@ -241,89 +226,95 @@
       ]
     },
     {
-      "headline": "Gene-editing animal study retracted following death of child",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04134-4",
-      "timestamp": "2026-12-17",
+      "headline": "Riapre il Duomo dell’Aquila dopo 17 anni dal terremoto",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/duomo-dellaquila-riapertura-terremoto-2009/",
+      "timestamp": "2026-12-19T22:00:00+00:00",
       "themes": [
-        "dna"
+        "seismic"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
+        "analog-ondograph",
+        "seismic-noise"
       ]
     },
     {
-      "headline": "Speed up retractions — or slow down publication",
+      "headline": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "timestamp": "2026-12-18\nT02:50:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "New brain-stimulation approach could create richer visual experiences for blind people",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
+      "timestamp": "2026-12-17\nT04:55:00\nZ",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
+      "headline": "100 Years of Attenborough: a festive song by <i>Nature</i>",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04144-2",
-      "timestamp": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "timestamp": "2026-12-19",
       "themes": [],
       "works": []
     },
     {
-      "headline": "L’artista italo-russo figlio di un partigiano italiano. La riscoperta dell’archivio di Gino Sinigaglia",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/artista-gino-sinigaglia-russia-archivio/",
-      "timestamp": "2026-12-19T13:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+      "headline": "AI flags hundreds of papers with data seemingly created by random number generators",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
-      "timestamp": "2026-12-18\nT03:30:00\nZ",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "timestamp": "2026-12-17",
       "themes": [
-        "migration",
-        "water"
+        "ai"
       ],
       "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "nilanka",
-        "flusso"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     }
   ]
