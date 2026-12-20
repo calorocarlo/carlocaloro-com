@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T19:17:41.199058+00:00",
-  "rotation_size": 23,
+  "generated_at": "2026-12-20T23:27:17.995403+00:00",
+  "rotation_size": 14,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,54 +11,104 @@
   ],
   "rotation": [
     {
-      "headline": "French FM urges Israel to withdraw troops from Lebanon , slams settlement expansion",
+      "headline": "Briefing Chat: What's in store for AI in 2027?",
       "lang": "en",
-      "source": "al-monitor.com",
-      "url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
-      "timestamp": "2026-12-20T17:45:00+00:00",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "timestamp": "2026-12-18",
       "themes": [
-        "war"
+        "ai"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
       ]
     },
     {
-      "headline": "A Milano c’è una casa dove moda e arte si incontrano senza parlare di mercato",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/moda/2026/12/intervista-beniamino-marini/",
-      "timestamp": "2026-12-20T09:00:00+00:00",
+      "headline": "Magical leaves and dug-up poetry: Books in brief",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04046-3",
+      "timestamp": "2026-12-18",
       "themes": [
-        "economy"
+        "language"
       ],
       "works": [
-        "still-silent-dance",
-        "plus-size",
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
         "ode-al-fallimento",
         "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
+        "ruet-moles-machina-mundi",
         "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "natura-morta",
-        "agon"
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
       ]
     },
     {
-      "headline": "Riapre il Duomo dell’Aquila dopo 17 anni dal terremoto",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/architettura/2026/12/duomo-dellaquila-riapertura-terremoto-2009/",
-      "timestamp": "2026-12-19T22:00:00+00:00",
+      "headline": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "timestamp": "2026-12-17",
       "themes": [
-        "seismic"
+        "ai"
       ],
       "works": [
-        "analog-ondograph",
-        "seismic-noise"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Gene-editing animal study retracted following death of child",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "timestamp": "2026-12-17",
+      "themes": [
+        "dna"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
       ]
     },
     {
@@ -131,83 +181,23 @@
       ]
     },
     {
-      "headline": "US senator sees  no indication  Trump interested in invading Cuba",
-      "lang": "en",
-      "source": "aa.com.tr",
-      "url": "https://aa.com.tr/en/americas/us-senator-sees-no-indication-trump-interested-in-invading-cuba/4165336",
-      "timestamp": "2026-12-20T17:45:00+00:00",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "headline": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
-      "timestamp": "2026-12-18\nT02:50:00\nZ",
+      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+      "timestamp": "2026-12-18\nT03:30:00\nZ",
       "themes": [
-        "ai"
+        "migration",
+        "water"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "nilanka",
+        "flusso"
       ]
-    },
-    {
-      "headline": "Gene-editing animal study retracted following death of child",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04134-4",
-      "timestamp": "2026-12-17",
-      "themes": [
-        "dna"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "Timothée Chalamet calls for AI guardrails while hosting  SNL  – NBC New York",
-      "lang": "en",
-      "source": "nbcnewyork.com",
-      "url": "https://www.nbcnewyork.com/entertainment/entertainment-news/timothee-chalamet-ai-guardrails-hosting-snl/6586825/",
-      "timestamp": "2026-12-20T17:45:00+00:00",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Do people actually need more rest in the winter ? Sleep doctors weigh in",
-      "lang": "en",
-      "source": "fox7austin.com",
-      "url": "https://www.fox7austin.com/news/do-people-actually-need-more-rest-winter-sleep-doctors-weigh",
-      "timestamp": "2026-12-20T17:45:00+00:00",
-      "themes": [],
-      "works": []
     },
     {
       "headline": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
@@ -247,11 +237,34 @@
       ]
     },
     {
-      "headline": "Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift",
+      "headline": "A Milano c’è una casa dove moda e arte si incontrano senza parlare di mercato",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/moda/2026/12/intervista-beniamino-marini/",
+      "timestamp": "2026-12-20T09:00:00+00:00",
+      "themes": [
+        "economy"
+      ],
+      "works": [
+        "still-silent-dance",
+        "plus-size",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "natura-morta",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
       "lang": "en",
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html",
-      "timestamp": "2026-12-20T17:45:00+00:00",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "timestamp": "2026-12-18\nT02:50:00\nZ",
       "themes": [
         "ai"
       ],
@@ -267,55 +280,13 @@
       ]
     },
     {
-      "headline": "Harlem River rescue : NYPD saves 6 - year - old girl from NYC waters",
+      "headline": "A mischievous mathematician creates physical objects that defy intuition",
       "lang": "en",
-      "source": "abc7ny.com",
-      "url": "https://abc7ny.com/post/harlem-river-rescue-nypd-saves-6-year-old-girl-nyc-waters/20181885/",
-      "timestamp": "2026-12-20T17:45:00+00:00",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04116-6",
-      "timestamp": "2026-12-17",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "French FM urges Israel to withdraw troops from Lebanon",
-      "lang": "en",
-      "source": "freemalaysiatoday.com",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/french-fm-urges-israel-to-withdraw-troops-from-lebanon",
-      "timestamp": "2026-12-20T17:45:00+00:00",
-      "themes": [
-        "war"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
-      ]
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+      "timestamp": "2026-12-18\nT04:30:00\nZ",
+      "themes": [],
+      "works": []
     },
     {
       "headline": "La stagione newyorkese di John Lennon e Yoko Ono in un documentario d’autore",
@@ -354,108 +325,6 @@
         "lanterne",
         "flusso",
         "conosci-no",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Delhi to create 123 - post GST executive cadre to tackle tax evasion and revenue loss : Details here",
-      "lang": "en",
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
-      "timestamp": "2026-12-20T17:45:00+00:00",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
-      "timestamp": "2026-12-18\nT03:30:00\nZ",
-      "themes": [
-        "water",
-        "migration"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "nilanka",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "Magical leaves and dug-up poetry: Books in brief",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04046-3",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "language"
-      ],
-      "works": [
-        "revesso",
-        "tracing",
-        "tressa",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "lipogesture",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "nice-to-meet-me",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
-      "lang": "en",
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
-      "timestamp": "2026-12-20T17:45:00+00:00",
-      "themes": [
-        "war"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi"
-      ]
-    },
-    {
-      "headline": "Briefing Chat: What's in store for AI in 2027?",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04172-y",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
         "ordinateur"
       ]
     }
