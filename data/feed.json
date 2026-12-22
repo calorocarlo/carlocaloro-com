@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T11:26:37.482338+00:00",
-  "rotation_size": 13,
+  "generated_at": "2026-12-22T19:14:32.860539+00:00",
+  "rotation_size": 16,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,119 +11,11 @@
   ],
   "rotation": [
     {
-      "headline": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
-      "timestamp": "2026-12-18\nT03:30:00\nZ",
-      "themes": [
-        "water",
-        "migration"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "nilanka",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "Magical leaves and dug-up poetry: Books in brief",
+      "headline": "Author Correction: Towards autonomous medical artificial intelligence agents",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04046-3",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "language"
-      ],
-      "works": [
-        "revesso",
-        "tracing",
-        "tressa",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "lipogesture",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "nice-to-meet-me",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Five AI discoveries from the world’s biggest machine-learning conference",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04106-8",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
-      "timestamp": "2026-12-21\nT04:54:00\nZ",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
-      ]
-    },
-    {
-      "headline": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
-      "timestamp": "2026-12-18\nT02:50:00\nZ",
+      "url": "https://www.nature.com/articles/s41586-026-11551-y",
+      "timestamp": "2026-12-21",
       "themes": [
         "ai"
       ],
@@ -166,8 +58,8 @@
       "url": "https://www.nature.com/articles/d41586-026-04184-8",
       "timestamp": "2026-12-22",
       "themes": [
-        "language",
-        "ai"
+        "ai",
+        "language"
       ],
       "works": [
         "revesso",
@@ -204,70 +96,32 @@
       ]
     },
     {
-      "headline": "Arab News | Jordan foreign minister , Nepali counterpart discuss Israeli strike on UN position in southern Syria",
+      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
       "lang": "en",
-      "source": "arabnews.com",
-      "url": "https://www.arabnews.com/middle-east/jordans-foreign-minister-nepali-counterpart-discuss-israeli-strike-on-un-position-in-southern-syria-3017359",
-      "timestamp": "2026-12-22T06:30:00+00:00",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "timestamp": "2026-12-21\nT04:54:00\nZ",
       "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
-    },
-    {
-      "headline": "What is the function of consciousness? The answer could shape AI",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04185-7",
-      "timestamp": "2026-12-22",
-      "themes": [
-        "ai"
+        "neural"
       ],
       "works": [
         "revesso",
-        "occhi-eye-code-agency",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
         "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
         "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11216-w",
-      "timestamp": "2026-12-18",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Author Correction: Towards autonomous medical artificial intelligence agents",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11551-y",
-      "timestamp": "2026-12-21",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "veto-a"
       ]
     },
     {
@@ -291,11 +145,52 @@
       ]
     },
     {
-      "headline": "Google Own Words Come Back to Haunt It : Deleted Post Confirms AI Search Threat to News Sites",
+      "headline": "Asansol Coal Mine Tragedy : ECL Assures Permanent Employment & Financial Compensation As Victim Bodies Are Handed Over To Families",
       "lang": "en",
-      "source": "oneindia.com",
-      "url": "https://www.oneindia.com/artificial-intelligence/google-own-words-come-back-to-haunt-it-deleted-post-confirms-ai-search-threat-to-news-sites-8296365.html",
-      "timestamp": "2026-12-22T06:30:00+00:00",
+      "source": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/india/asansol-coal-mine-tragedy-ecl-assures-permanent-employment-financial-compensation-as-victims-bodies-are-handed-over-to-families",
+      "timestamp": "2026-12-22T18:15:00+00:00",
+      "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04072-1",
+      "timestamp": "2026-12-17",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "La fiera ArtVerona cambia tutto: nuove date, nuovo format e nuova sede da archeologia industriale. Le parole della direttrice",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/professioni-e-professionisti/fiere/2026/12/novita-artverona-2027-gallerie-mercatali/",
+      "timestamp": "2026-12-22T14:00:00+00:00",
+      "themes": [
+        "heritage"
+      ],
+      "works": [
+        "tracing",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03980-6",
+      "timestamp": "2026-12-22",
       "themes": [
         "ai"
       ],
@@ -307,6 +202,145 @@
         "nice-to-meet-me",
         "veto-l",
         "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "timestamp": "2026-12-22\nT08:00:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "What is the function of consciousness? The answer could shape AI",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04185-7",
+      "timestamp": "2026-12-22",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Father , Daughter Detained By ICE To Reunite For Christmas",
+      "lang": "en",
+      "source": "650keni.iheart.com",
+      "url": "https://650keni.iheart.com/content/2026-12-22-father-daughter-detained-by-ice-to-reunite-for-christmas/",
+      "timestamp": "2026-12-22T18:15:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "timestamp": "2026-12-18\nT02:50:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "West Coast Cookbook & Speakeasy Daily Special , Tarrytown Chowder Tuesdays 8am PT / 11am ET",
+      "lang": "en",
+      "source": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/22/800145380/community/west-coast-cookbook-speakeasy-daily-special-tarrytown-chowder-tuesdays-8am-pt-11am-et/",
+      "timestamp": "2026-12-22T18:15:00+00:00",
+      "themes": [
+        "water"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "timestamp": "2026-12-18",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Magical leaves and dug-up poetry: Books in brief",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04046-3",
+      "timestamp": "2026-12-18",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
         "ordinateur"
       ]
     }
