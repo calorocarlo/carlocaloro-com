@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T07:10:31.785516+00:00",
-  "rotation_size": 15,
+  "generated_at": "2026-12-23T15:45:02.415706+00:00",
+  "rotation_size": 13,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -10,156 +10,6 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
-    {
-      "headline": "Five AI discoveries from the world’s biggest machine-learning conference",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04106-8",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04135-3",
-      "timestamp": "2026-12-21",
-      "themes": [
-        "dna"
-      ],
-      "works": [
-        "dna-dance-needs-action",
-        "genofish",
-        "sway-fune",
-        "pseudomonas-aeruginosa",
-        "braccio",
-        "clothing",
-        "laniccia",
-        "apaf1-bcl2",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "Briefing Chat: What's in store for AI in 2027?",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04172-y",
-      "timestamp": "2026-12-18",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
-      "timestamp": "2026-12-22\nT04:45:00\nZ",
-      "themes": [
-        "preparedness"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "stoffe",
-        "signum-monitorium",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "What is the function of consciousness? The answer could shape AI",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04185-7",
-      "timestamp": "2026-12-22",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Job satisfaction trends need a closer look",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04182-w",
-      "timestamp": "2026-12-22",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Journals mustn’t penalize authors who use AI for language support",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04184-8",
-      "timestamp": "2026-12-22",
-      "themes": [
-        "ai",
-        "language"
-      ],
-      "works": [
-        "revesso",
-        "tracing",
-        "tressa",
-        "occhi-eye-code-agency",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "lipogesture",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
-      ]
-    },
     {
       "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
       "lang": "en",
@@ -190,11 +40,11 @@
       ]
     },
     {
-      "headline": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "headline": "Author Correction: Towards autonomous medical artificial intelligence agents",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03980-6",
-      "timestamp": "2026-12-22",
+      "url": "https://www.nature.com/articles/s41586-026-11551-y",
+      "timestamp": "2026-12-21",
       "themes": [
         "ai"
       ],
@@ -250,11 +100,11 @@
       ]
     },
     {
-      "headline": "Author Correction: Towards autonomous medical artificial intelligence agents",
+      "headline": "Briefing Chat: What's in store for AI in 2027?",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11551-y",
-      "timestamp": "2026-12-21",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "timestamp": "2026-12-18",
       "themes": [
         "ai"
       ],
@@ -270,29 +120,6 @@
       ]
     },
     {
-      "headline": "La fiera ArtVerona cambia tutto: nuove date, nuovo format e nuova sede da archeologia industriale. Le parole della direttrice",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/professioni-e-professionisti/fiere/2026/12/novita-artverona-2027-gallerie-mercatali/",
-      "timestamp": "2026-12-22T14:00:00+00:00",
-      "themes": [
-        "heritage"
-      ],
-      "works": [
-        "tracing",
-        "aulos"
-      ]
-    },
-    {
-      "headline": "Dopo tre anni di restauri un prestigioso palazzo barocco di Bologna riapre al pubblico",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/2026/12/riapre-palazzo-pepoli-campogrande-bologna/",
-      "timestamp": "2026-12-22T13:30:00+00:00",
-      "themes": [],
-      "works": []
-    },
-    {
       "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
       "lang": "en",
       "source": "Science Magazine",
@@ -306,11 +133,172 @@
       ]
     },
     {
+      "headline": "Journals mustn’t penalize authors who use AI for language support",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04184-8",
+      "timestamp": "2026-12-22",
+      "themes": [
+        "language",
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "timestamp": "2026-12-22\nT04:45:00\nZ",
+      "themes": [
+        "preparedness"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "stoffe",
+        "signum-monitorium",
+        "seismic-noise"
+      ]
+    },
+    {
+      "headline": "What is the function of consciousness? The answer could shape AI",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04185-7",
+      "timestamp": "2026-12-22",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04135-3",
+      "timestamp": "2026-12-21",
+      "themes": [
+        "dna"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "genofish",
+        "sway-fune",
+        "pseudomonas-aeruginosa",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "apaf1-bcl2",
+        "aulos"
+      ]
+    },
+    {
       "headline": "At world’s biggest AI conference, all eyes were on automated research",
       "lang": "en",
       "source": "Science Magazine",
       "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
       "timestamp": "2026-12-22\nT02:10:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03980-6",
+      "timestamp": "2026-12-22",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Lost in the machine: what AI still can’t translate",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "timestamp": "2026-12-23",
       "themes": [
         "ai"
       ],
