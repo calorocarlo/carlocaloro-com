@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:14:32.860539+00:00",
-  "rotation_size": 16,
+  "generated_at": "2026-12-23T00:25:43.506272+00:00",
+  "rotation_size": 29,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -16,6 +16,99 @@
       "source": "Nature briefing",
       "url": "https://www.nature.com/articles/s41586-026-11551-y",
       "timestamp": "2026-12-21",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "timestamp": "2026-12-22\nT08:00:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.31735",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Lock Settled Tokens: Accelerating Continuous Diffusion Language Models by Decoupling State Evolution from Recomputation",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32271",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32019",
+      "timestamp": "2026-12-22T05:00:00+00:00",
       "themes": [
         "ai"
       ],
@@ -52,14 +145,63 @@
       ]
     },
     {
+      "headline": "MGFake: A Multi-Generator Corpus of AI-Written Fake News Across Multiple Domains",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32198",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "timestamp": "2026-12-21\nT04:54:00\nZ",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
       "headline": "Journals mustn’t penalize authors who use AI for language support",
       "lang": "en",
       "source": "Nature briefing",
       "url": "https://www.nature.com/articles/d41586-026-04184-8",
       "timestamp": "2026-12-22",
       "themes": [
-        "ai",
-        "language"
+        "language",
+        "ai"
       ],
       "works": [
         "revesso",
@@ -96,40 +238,20 @@
       ]
     },
     {
-      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
-      "timestamp": "2026-12-21\nT04:54:00\nZ",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
-      ]
-    },
-    {
-      "headline": "Briefing Chat: What's in store for AI in 2027?",
+      "headline": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "url": "https://www.nature.com/articles/s41586-026-11410-w",
       "timestamp": "2026-12-18",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.31887",
+      "timestamp": "2026-12-22T05:00:00+00:00",
       "themes": [
         "ai"
       ],
@@ -145,31 +267,299 @@
       ]
     },
     {
-      "headline": "Asansol Coal Mine Tragedy : ECL Assures Permanent Employment & Financial Compensation As Victim Bodies Are Handed Over To Families",
+      "headline": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
       "lang": "en",
-      "source": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/india/asansol-coal-mine-tragedy-ecl-assures-permanent-employment-financial-compensation-as-victims-bodies-are-handed-over-to-families",
-      "timestamp": "2026-12-22T18:15:00+00:00",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.31653",
+      "timestamp": "2026-12-22T05:00:00+00:00",
       "themes": [
-        "labor"
+        "language"
       ],
       "works": [
-        "still-silent-dance",
-        "autarchic-iron",
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
         "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
       ]
     },
     {
-      "headline": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "headline": "At world’s biggest AI conference, all eyes were on automated research",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04072-1",
-      "timestamp": "2026-12-17",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "timestamp": "2026-12-22\nT02:10:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Efficient Serbian Language and Question Answering Adaptation of LLaMA 3.2 model",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32210",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "MedBiasBench: Medical Question Benchmark for LLM Bias Estimation",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32087",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32234",
+      "timestamp": "2026-12-22T05:00:00+00:00",
       "themes": [],
       "works": []
+    },
+    {
+      "headline": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.31549",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "language",
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "IndicSwipe-v2: A High-Performance, On-Device Gesture Typing Mobile Keyboard for 22 Indian Languages",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32308",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "body"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "revesso",
+        "dna-dance-needs-action",
+        "still-silent-dance",
+        "genofish",
+        "tracing",
+        "tressa",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "occhi-eye-code-agency",
+        "biofeedback-vegetale",
+        "stoffe",
+        "memory-foam",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "skin-to-skin",
+        "lipogesture",
+        "moving-around-skin",
+        "tote",
+        "stretching-the-life",
+        "symbiotic-resonance",
+        "plus-size",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "dynamic-equilibrium",
+        "infiltr-azioni",
+        "instant-soluble",
+        "sway-fune",
+        "small-root-plant-space",
+        "sneak-peek",
+        "monument-unknown-animals",
+        "binding-or-not-binding",
+        "hidden-in-plain-sight",
+        "myim",
+        "pseudomonas-aeruginosa",
+        "disoccupazione-suolo-pubblico",
+        "lumpenwringer",
+        "soglie",
+        "soft-hard",
+        "braccio",
+        "clothing",
+        "laniccia",
+        "piedi",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "natura-morta",
+        "apaf1-bcl2",
+        "nice-to-meet-me",
+        "veto-l",
+        "agon",
+        "aulos",
+        "pentagono",
+        "lanterne",
+        "tanato",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Can Your Large Language Model Play Rock Paper Scissors with You?",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.31981",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "language",
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "occhi-eye-code-agency",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
     },
     {
       "headline": "La fiera ArtVerona cambia tutto: nuove date, nuovo format e nuova sede da archeologia industriale. Le parole della direttrice",
@@ -186,110 +576,11 @@
       ]
     },
     {
-      "headline": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "headline": "Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03980-6",
-      "timestamp": "2026-12-22",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "timestamp": "2026-12-22\nT08:00:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "What is the function of consciousness? The answer could shape AI",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04185-7",
-      "timestamp": "2026-12-22",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Father , Daughter Detained By ICE To Reunite For Christmas",
-      "lang": "en",
-      "source": "650keni.iheart.com",
-      "url": "https://650keni.iheart.com/content/2026-12-22-father-daughter-detained-by-ice-to-reunite-for-christmas/",
-      "timestamp": "2026-12-22T18:15:00+00:00",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
-      "timestamp": "2026-12-18\nT02:50:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "West Coast Cookbook & Speakeasy Daily Special , Tarrytown Chowder Tuesdays 8am PT / 11am ET",
-      "lang": "en",
-      "source": "dailykos.com",
-      "url": "https://www.dailykos.com/stories/2026/12/22/800145380/community/west-coast-cookbook-speakeasy-daily-special-tarrytown-chowder-tuesdays-8am-pt-11am-et/",
-      "timestamp": "2026-12-22T18:15:00+00:00",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
-      ]
-    },
-    {
-      "headline": "Five AI discoveries from the world’s biggest machine-learning conference",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04106-8",
-      "timestamp": "2026-12-18",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.31590",
+      "timestamp": "2026-12-22T05:00:00+00:00",
       "themes": [
         "ai"
       ],
@@ -341,6 +632,162 @@
         "lanterne",
         "flusso",
         "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "timestamp": "2026-12-18",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Can Small Language Models Detect Hate Speech? When Humans and Models Disagree",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32045",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "FRAAC-v2: An Open Speech-Enabled French Multimodal LLM and Dataset for Pictogram-Based AAC",
+      "lang": "en",
+      "source": "arXiv cs.CL (computational linguistics)",
+      "url": "https://arxiv.org/abs/2612.32197",
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "timestamp": "2026-12-22\nT04:45:00\nZ",
+      "themes": [
+        "preparedness"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "stoffe",
+        "signum-monitorium",
+        "seismic-noise"
+      ]
+    },
+    {
+      "headline": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03980-6",
+      "timestamp": "2026-12-22",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Briefing Chat: What's in store for AI in 2027?",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "timestamp": "2026-12-18",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "What is the function of consciousness? The answer could shape AI",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04185-7",
+      "timestamp": "2026-12-22",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
         "ordinateur"
       ]
     }
