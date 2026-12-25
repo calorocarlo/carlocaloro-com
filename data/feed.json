@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:48:11.716376+00:00",
-  "rotation_size": 22,
+  "generated_at": "2026-12-25T03:02:50.906419+00:00",
+  "rotation_size": 21,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,20 +11,18 @@
   ],
   "rotation": [
     {
-      "headline": "Large language model use distorts the scientific record with hallucinated citations",
+      "headline": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "url": "https://www.nature.com/articles/s41586-026-11429-z",
       "timestamp": "2026-12-23",
       "themes": [
-        "ai",
         "language"
       ],
       "works": [
         "revesso",
         "tracing",
         "tressa",
-        "occhi-eye-code-agency",
         "cilindri-plexiglas",
         "progetto-generativo-unwritten",
         "lipogesture",
@@ -45,12 +43,112 @@
         "io-nel-progetto-di-un-altro",
         "day-doesnt-know-night",
         "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
         "pentagono",
         "lanterne",
         "flusso",
         "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03957-5",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "timestamp": "2026-12-22\nT08:00:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "At world’s biggest AI conference, all eyes were on automated research",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "timestamp": "2026-12-22\nT02:10:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03943-x",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
+      "headline": "Lost in the machine: what AI still can’t translate",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
         "ordinateur"
       ]
     },
@@ -69,10 +167,10 @@
       ]
     },
     {
-      "headline": "AI can use smartwatch signals to detect high blood pressure",
+      "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
       "timestamp": "2026-12-23",
       "themes": [
         "ai"
@@ -125,61 +223,47 @@
       ]
     },
     {
-      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
-      "timestamp": "2026-12-21\nT04:54:00\nZ",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
-      ]
-    },
-    {
-      "headline": "Sabbia, colla e spumante. Così dipingeva Pasolini (la mostra in Toscana)",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/12/pasolini-mostra-serre-di-rapolano/",
-      "timestamp": "2026-12-24T18:00:00+00:00",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "timestamp": "2026-12-22\nT08:00:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "Lost in the machine: what AI still can’t translate",
+      "headline": "A neural clock underlying an auditory memory",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04021-y",
+      "url": "https://www.nature.com/articles/s41586-026-11469-5",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "AI can use smartwatch signals to detect high blood pressure",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03871-w",
       "timestamp": "2026-12-23",
       "themes": [
         "ai"
@@ -196,22 +280,13 @@
       ]
     },
     {
-      "headline": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "headline": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11569-2",
+      "url": "https://www.nature.com/articles/d41586-026-03858-7",
       "timestamp": "2026-12-23",
-      "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
-      ]
+      "themes": [],
+      "works": []
     },
     {
       "headline": "Un artista italiano affronta il rapporto tra corpo umano e tecnologie a Berlino. Immagini e intervista",
@@ -292,40 +367,86 @@
       ]
     },
     {
-      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "headline": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03957-5",
+      "url": "https://www.nature.com/articles/s41586-026-11569-2",
       "timestamp": "2026-12-23",
       "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "Large language model use distorts the scientific record with hallucinated citations",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "language",
         "ai"
       ],
       "works": [
         "revesso",
+        "tracing",
+        "tressa",
         "occhi-eye-code-agency",
+        "cilindri-plexiglas",
         "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
         "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
         "nice-to-meet-me",
         "veto-l",
         "veto-a",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
         "ordinateur"
       ]
     },
     {
-      "headline": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11420-8",
-      "timestamp": "2026-12-23",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03943-x",
-      "timestamp": "2026-12-23",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "timestamp": "2026-12-21\nT04:54:00\nZ",
       "themes": [
         "neural"
       ],
@@ -350,56 +471,31 @@
       ]
     },
     {
-      "headline": "At world’s biggest AI conference, all eyes were on automated research",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
-      "timestamp": "2026-12-22\nT02:10:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "headline": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "url": "https://www.nature.com/articles/s41586-026-11573-6",
+      "timestamp": "2026-12-23",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11435-1",
       "timestamp": "2026-12-23",
       "themes": [
-        "ai"
+        "collective"
       ],
       "works": [
         "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "skin-to-skin",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "infiltr-azioni",
+        "binding-or-not-binding",
+        "repubblica-del-fare"
       ]
     },
     {
@@ -430,111 +526,6 @@
         "ruet-moles-machina-mundi",
         "natura-morta",
         "seismic-noise"
-      ]
-    },
-    {
-      "headline": "Versatile photonic integration of modulation-free stabilized lasers",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11487-3",
-      "timestamp": "2026-12-23",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11429-z",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "language"
-      ],
-      "works": [
-        "revesso",
-        "tracing",
-        "tressa",
-        "cilindri-plexiglas",
-        "progetto-generativo-unwritten",
-        "lipogesture",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "nice-to-meet-me",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11435-1",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
-      ]
-    },
-    {
-      "headline": "A neural clock underlying an auditory memory",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11469-5",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
       ]
     }
   ]
