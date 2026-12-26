@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:48:11.561445+00:00",
+  "generated_at": "2026-12-26T02:57:14.117095+00:00",
   "rotation_size": 10,
   "silence_phrases": [
     "the world is silent on this archive for now",
@@ -110,11 +110,11 @@
       ]
     },
     {
-      "headline": "Storia di MINA, lo spazio di Milano dedicato all’arte, alla fotografia e alle idee indipendenti",
+      "headline": "Ci sono degli artisti che si passano chiavette USB di città in città per costruire un archivio condiviso",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/2026/12/mina-spazio-indipendente-milano/",
-      "timestamp": "2026-12-25T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/vogelsbergstrasse-archivio-digitale-chiavetta-usb/",
+      "timestamp": "2026-12-25T12:00:00+00:00",
       "themes": [
         "memory"
       ],
@@ -167,26 +167,13 @@
       ]
     },
     {
-      "headline": "ARSONARS, il sonar che scandaglia i giovani talenti creativi. Intervista ai fondatori",
+      "headline": "Come Fausta Squatriti faceva dialogare Buster Keaton, geometria e arte. La mostra a Milano",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/2026/12/intervista-ai-fondatori-di-arsonars/",
-      "timestamp": "2026-12-25T17:00:00+00:00",
+      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/fausta-squatriti-milano-mostra/",
+      "timestamp": "2026-12-25T15:00:00+00:00",
       "themes": [],
       "works": []
-    },
-    {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
     },
     {
       "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
@@ -205,11 +192,11 @@
       ]
     },
     {
-      "headline": "Ci sono degli artisti che si passano chiavette USB di città in città per costruire un archivio condiviso",
+      "headline": "Storia di MINA, lo spazio di Milano dedicato all’arte, alla fotografia e alle idee indipendenti",
       "lang": "it",
       "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/2026/12/vogelsbergstrasse-archivio-digitale-chiavetta-usb/",
-      "timestamp": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/mina-spazio-indipendente-milano/",
+      "timestamp": "2026-12-25T22:00:00+00:00",
       "themes": [
         "memory"
       ],
@@ -239,6 +226,19 @@
         "pentagono",
         "lanterne",
         "tanato"
+      ]
+    },
+    {
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
       ]
     }
   ]
