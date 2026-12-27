@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T07:05:34.015600+00:00",
-  "rotation_size": 8,
+  "generated_at": "2026-12-27T14:29:40.437923+00:00",
+  "rotation_size": 10,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -10,6 +10,146 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
+    {
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "I 6 fatti e fenomeni più importanti del mercato dell’arte nel 2026",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/fenomeni-piu-importanti-mercato-arte-2026-best-of/",
+      "timestamp": "2026-12-26T22:00:00+00:00",
+      "themes": [
+        "economy"
+      ],
+      "works": [
+        "still-silent-dance",
+        "plus-size",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "autarchic-iron",
+        "bluemoon-operation",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "natura-morta",
+        "agon"
+      ]
+    },
+    {
+      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "timestamp": "2026-12-21\nT04:54:00\nZ",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
+      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "timestamp": "2026-12-22\nT08:00:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "I dimenticati dell’arte. La storia di Mario Sturani tra pittura, ceramica e scrittura",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/2026/12/mario-sturani-ceramista-lenci-pavese/",
+      "timestamp": "2026-12-27T11:00:00+00:00",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "timestamp": "2026-12-22\nT04:45:00\nZ",
+      "themes": [
+        "preparedness"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "stoffe",
+        "signum-monitorium",
+        "seismic-noise"
+      ]
+    },
+    {
+      "headline": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+      "timestamp": "2026-12-24\nT01:15:00\nZ",
+      "themes": [],
+      "works": []
+    },
     {
       "headline": "AI medical advice can turn dangerous when patients push back",
       "lang": "en",
@@ -133,100 +273,6 @@
         "veto-l",
         "veto-a",
         "ordinateur"
-      ]
-    },
-    {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
-      "timestamp": "2026-12-22\nT04:45:00\nZ",
-      "themes": [
-        "preparedness"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "stoffe",
-        "signum-monitorium",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "I 6 fatti e fenomeni più importanti del mercato dell’arte nel 2026",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/fenomeni-piu-importanti-mercato-arte-2026-best-of/",
-      "timestamp": "2026-12-26T22:00:00+00:00",
-      "themes": [
-        "economy"
-      ],
-      "works": [
-        "still-silent-dance",
-        "plus-size",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "autarchic-iron",
-        "bluemoon-operation",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "natura-morta",
-        "agon"
-      ]
-    },
-    {
-      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "timestamp": "2026-12-22\nT08:00:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
-      "timestamp": "2026-12-21\nT04:54:00\nZ",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
       ]
     }
   ]
