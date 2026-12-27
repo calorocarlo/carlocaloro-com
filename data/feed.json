@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:40:52.879952+00:00",
-  "rotation_size": 9,
+  "generated_at": "2026-12-27T23:46:05.385499+00:00",
+  "rotation_size": 10,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -10,106 +10,6 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
-    {
-      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
-      "timestamp": "2026-12-22\nT04:45:00\nZ",
-      "themes": [
-        "preparedness"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "stoffe",
-        "signum-monitorium",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "timestamp": "2026-12-22\nT08:00:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
-      "timestamp": "2026-12-21\nT04:54:00\nZ",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
-      ]
-    },
-    {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "At world’s biggest AI conference, all eyes were on automated research",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
-      "timestamp": "2026-12-22\nT02:10:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Judge restores energy grants to University of California after finding termination was politically motivated",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was",
-      "timestamp": "2026-12-21\nT12:45:00\nZ",
-      "themes": [],
-      "works": []
-    },
     {
       "headline": "AI medical advice can turn dangerous when patients push back",
       "lang": "en",
@@ -168,6 +68,35 @@
       ]
     },
     {
+      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "timestamp": "2026-12-21\nT04:54:00\nZ",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
       "headline": "Arte e musica. Intervista a Sophia Djebel Rose. Tra acid folk nomade, misticismo e rivolta poetica",
       "lang": "it",
       "source": "Artribune",
@@ -183,6 +112,114 @@
         "veto-l",
         "veto-a",
         "aulos"
+      ]
+    },
+    {
+      "headline": "Hantarex. Storia dei leggendari monitor di cui la videoarte non può fare a meno",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/hantarex-monitor-storia-videoarte/",
+      "timestamp": "2026-12-27T22:00:00+00:00",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
+    {
+      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "timestamp": "2026-12-22\nT04:45:00\nZ",
+      "themes": [
+        "preparedness"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "stoffe",
+        "signum-monitorium",
+        "seismic-noise"
+      ]
+    },
+    {
+      "headline": "Dall’Altare della Patria di Roma al Capitolio Nacional dell’Avana. Lo scultore che conquistò Cuba",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/2026/12/angelo-zanelli-roma-avana/",
+      "timestamp": "2026-12-27T17:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "At world’s biggest AI conference, all eyes were on automated research",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "timestamp": "2026-12-22\nT02:10:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "timestamp": "2026-12-22\nT08:00:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
       ]
     }
   ]
