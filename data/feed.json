@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T16:25:39.958361+00:00",
-  "rotation_size": 8,
+  "generated_at": "2026-12-29T01:03:24.429912+00:00",
+  "rotation_size": 11,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -10,6 +10,43 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
+    {
+      "headline": "La casa editrice romana che pubblicherà il Booker Prize 2026. La storia di Mercurio",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/editoria/2026/12/mercurio-casa-editrice-matteo-trevisani-intervista/",
+      "timestamp": "2026-12-28T22:00:00+00:00",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
+    },
     {
       "headline": "Spettacoli 2026, tra teatro e danza, ecco una carrellata di quelli da ricordare",
       "lang": "it",
@@ -89,43 +126,6 @@
       ]
     },
     {
-      "headline": "Hantarex. Storia dei leggendari monitor di cui la videoarte non può fare a meno",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/new-media/2026/12/hantarex-monitor-storia-videoarte/",
-      "timestamp": "2026-12-27T22:00:00+00:00",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
       "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
       "lang": "en",
       "source": "Science Magazine",
@@ -139,19 +139,129 @@
       ]
     },
     {
-      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
-      "timestamp": "2026-12-22\nT04:45:00\nZ",
+      "headline": "In una mostra a Rotterdam il collettivo Slavs and Tatars esplora il potere del linguaggio",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/2026/12/slavs-and-tatars-rotterdam/",
+      "timestamp": "2026-12-28T17:00:00+00:00",
       "themes": [
-        "preparedness"
+        "collective",
+        "language"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "stoffe",
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "skin-to-skin",
+        "lipogesture",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "infiltr-azioni",
+        "instant-soluble",
+        "binding-or-not-binding",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "AI medical advice can turn dangerous when patients push back",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "timestamp": "2026-12-24\nT02:00:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "timestamp": "2026-12-28\nT01:00:00\nZ",
+      "themes": [
+        "water"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
         "signum-monitorium",
-        "seismic-noise"
+        "deepest-point-tiber",
+        "flusso"
+      ]
+    },
+    {
+      "headline": "La fabbrica della Renault è diventata un centro d’arte. Ecco la prima mostra da Large a Parigi",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/2026/12/moteur-imaginaire-mostra-large-parigi/",
+      "timestamp": "2026-12-28T13:00:00+00:00",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "At world’s biggest AI conference, all eyes were on automated research",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "timestamp": "2026-12-22\nT02:10:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
       ]
     },
     {
@@ -184,56 +294,19 @@
       ]
     },
     {
-      "headline": "AI medical advice can turn dangerous when patients push back",
+      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
-      "timestamp": "2026-12-24\nT02:00:00\nZ",
+      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "timestamp": "2026-12-22\nT04:45:00\nZ",
       "themes": [
-        "ai"
+        "preparedness"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
-      "themes": [
-        "pandemic"
-      ],
-      "works": [
-        "pseudomonas-aeruginosa"
-      ]
-    },
-    {
-      "headline": "At world’s biggest AI conference, all eyes were on automated research",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
-      "timestamp": "2026-12-22\nT02:10:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "be-prepared-be-safe",
+        "stoffe",
+        "signum-monitorium",
+        "seismic-noise"
       ]
     }
   ]
