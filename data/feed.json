@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:11:26.659571+00:00",
+  "generated_at": "2026-12-29T23:29:58.284800+00:00",
   "rotation_size": 23,
   "silence_phrases": [
     "the world is silent on this archive for now",
@@ -31,96 +31,33 @@
       ]
     },
     {
-      "headline": "La casa editrice romana che pubblicherà il Booker Prize 2026. La storia di Mercurio",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/editoria/2026/12/mercurio-casa-editrice-matteo-trevisani-intervista/",
-      "timestamp": "2026-12-28T22:00:00+00:00",
+      "headline": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04180-y",
+      "timestamp": "2026-12-23",
       "themes": [
-        "memory"
+        "environment"
       ],
       "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
+        "genofish",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "dynamic-equilibrium",
         "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Lost in the machine: what AI still can’t translate",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04021-y",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11435-1",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
-      ]
-    },
-    {
-      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
-      "timestamp": "2026-12-28\nT01:00:00\nZ",
-      "themes": [
-        "water"
-      ],
-      "works": [
         "analog-ondograph",
+        "monument-unknown-animals",
         "absorption",
+        "myim",
+        "pseudomonas-aeruginosa",
         "signum-monitorium",
         "deepest-point-tiber",
-        "flusso"
+        "ruet-moles-machina-mundi",
+        "natura-morta",
+        "seismic-noise"
       ]
     },
     {
@@ -137,13 +74,109 @@
       ]
     },
     {
-      "headline": "Tutto il meglio dell’architettura nel 2026 secondo Artribune",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/progettazione/architettura/2026/12/meglio-architettura-2026/",
-      "timestamp": "2026-12-29T08:00:00+00:00",
+      "headline": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03609-8",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "heritage"
+      ],
+      "works": [
+        "tracing",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "themes": [
+        "pandemic"
+      ],
+      "works": [
+        "pseudomonas-aeruginosa"
+      ]
+    },
+    {
+      "headline": "AI medical advice can turn dangerous when patients push back",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "timestamp": "2026-12-24\nT02:00:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11573-6",
+      "timestamp": "2026-12-23",
       "themes": [],
       "works": []
+    },
+    {
+      "headline": "Un video sull’intelligenza artificiale fatto senza intelligenza artificiale generativa. Qui in anteprima",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/forget-my-fate-opera-videoarte-intelligenza-artificiale/",
+      "timestamp": "2026-12-29T21:00:00+00:00",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03943-x",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
     },
     {
       "headline": "Storia dell’artista Serge Lutens e del suo palazzo segreto di Marrakech",
@@ -223,38 +256,30 @@
       ]
     },
     {
-      "headline": "At world’s biggest AI conference, all eyes were on automated research",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
-      "timestamp": "2026-12-22\nT02:10:00\nZ",
+      "headline": "In una mostra fotografica a Roma, lo scorrere del fiume Volturno diventa  metafora della vita",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/raffaela-mariniello-roma/",
+      "timestamp": "2026-12-29T17:00:00+00:00",
       "themes": [
-        "ai"
+        "water"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
       ]
     },
     {
-      "headline": "Ancient teeth in southern China are from an unresolved hominin lineage",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03609-8",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "heritage"
-      ],
-      "works": [
-        "tracing",
-        "aulos"
-      ]
+      "headline": "“Pagine” che pesano come pietre. A Ravenna lo scultore che da quarant’anni scrive nella terracotta",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-visive/2026/12/antonio-violetta-ravenna/",
+      "timestamp": "2026-12-29T13:00:00+00:00",
+      "themes": [],
+      "works": []
     },
     {
       "headline": "A neural clock underlying an auditory memory",
@@ -294,24 +319,50 @@
       ]
     },
     {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11435-1",
+      "timestamp": "2026-12-23",
       "themes": [
-        "pandemic"
+        "collective"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "revesso",
+        "skin-to-skin",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "infiltr-azioni",
+        "binding-or-not-binding",
+        "repubblica-del-fare"
       ]
     },
     {
-      "headline": "In una mostra fotografica a Roma, lo scorrere del fiume Volturno diventa  metafora della vita",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/raffaela-mariniello-roma/",
-      "timestamp": "2026-12-29T17:00:00+00:00",
+      "headline": "At world’s biggest AI conference, all eyes were on automated research",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "timestamp": "2026-12-22\nT02:10:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "timestamp": "2026-12-28\nT01:00:00\nZ",
       "themes": [
         "water"
       ],
@@ -324,10 +375,10 @@
       ]
     },
     {
-      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "headline": "Lost in the machine: what AI still can’t translate",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03957-5",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y",
       "timestamp": "2026-12-23",
       "themes": [
         "ai"
@@ -344,79 +395,33 @@
       ]
     },
     {
-      "headline": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "headline": "Versatile photonic integration of modulation-free stabilized lasers",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04180-y",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "environment"
-      ],
-      "works": [
-        "genofish",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "dynamic-equilibrium",
-        "small-root-plant-space",
-        "analog-ondograph",
-        "monument-unknown-animals",
-        "absorption",
-        "myim",
-        "pseudomonas-aeruginosa",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "natura-morta",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "AI medical advice can turn dangerous when patients push back",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
-      "timestamp": "2026-12-24\nT02:00:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
-      "timestamp": "2026-12-22\nT04:45:00\nZ",
-      "themes": [
-        "preparedness"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "stoffe",
-        "signum-monitorium",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11564-7",
+      "url": "https://www.nature.com/articles/s41586-026-11487-3",
       "timestamp": "2026-12-23",
       "themes": [],
       "works": []
+    },
+    {
+      "headline": "AI can use smartwatch signals to detect high blood pressure",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
     },
     {
       "headline": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
@@ -437,39 +442,10 @@
       ]
     },
     {
-      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03943-x",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
-      ]
-    },
-    {
-      "headline": "AI can use smartwatch signals to detect high blood pressure",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "url": "https://www.nature.com/articles/d41586-026-03957-5",
       "timestamp": "2026-12-23",
       "themes": [
         "ai"
