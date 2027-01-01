@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:29:29.875849+00:00",
-  "rotation_size": 19,
+  "generated_at": "2027-01-01T06:39:32.054353+00:00",
+  "rotation_size": 21,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -11,39 +11,23 @@
   ],
   "rotation": [
     {
-      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03943-x",
-      "timestamp": "2026-12-23",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
       "themes": [
-        "neural"
+        "pandemic"
       ],
       "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
+        "pseudomonas-aeruginosa"
       ]
     },
     {
-      "headline": "Lost in the machine: what AI still can’t translate",
+      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04021-y",
+      "url": "https://www.nature.com/articles/d41586-026-03957-5",
       "timestamp": "2026-12-23",
       "themes": [
         "ai"
@@ -57,62 +41,6 @@
         "veto-l",
         "veto-a",
         "ordinateur"
-      ]
-    },
-    {
-      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11435-1",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
-      ]
-    },
-    {
-      "headline": "AI medical advice can turn dangerous when patients push back",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
-      "timestamp": "2026-12-24\nT02:00:00\nZ",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
-      "timestamp": "2026-12-28\nT01:00:00\nZ",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
       ]
     },
     {
@@ -153,41 +81,11 @@
       ]
     },
     {
-      "headline": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "headline": "Lost in the machine: what AI still can’t translate",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04180-y",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y",
       "timestamp": "2026-12-23",
-      "themes": [
-        "environment"
-      ],
-      "works": [
-        "genofish",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "dynamic-equilibrium",
-        "small-root-plant-space",
-        "analog-ondograph",
-        "monument-unknown-animals",
-        "absorption",
-        "myim",
-        "pseudomonas-aeruginosa",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "natura-morta",
-        "seismic-noise"
-      ]
-    },
-    {
-      "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "timestamp": "2026-12-30\nT02:45:00\nZ",
       "themes": [
         "ai"
       ],
@@ -200,24 +98,6 @@
         "veto-l",
         "veto-a",
         "ordinateur"
-      ]
-    },
-    {
-      "headline": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11569-2",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "labor"
-      ],
-      "works": [
-        "still-silent-dance",
-        "autarchic-iron",
-        "disoccupazione-suolo-pubblico",
-        "repubblica-del-fare",
-        "lumpenwringer",
-        "agon"
       ]
     },
     {
@@ -258,22 +138,30 @@
       ]
     },
     {
-      "headline": "Il 2027 di Sky Arte si apre con la musica di Elisa",
-      "lang": "it",
-      "source": "Artribune",
-      "url": "https://www.artribune.com/arti-performative/musica/2026/12/elisa-kintsugi-documentario-sky-arte/",
-      "timestamp": "2026-12-31T10:00:00+00:00",
+      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "timestamp": "2026-12-28\nT01:00:00\nZ",
       "themes": [
-        "music"
+        "water"
       ],
       "works": [
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "sway-fune",
-        "veto-l",
-        "veto-a",
-        "aulos"
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
       ]
+    },
+    {
+      "headline": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03924-0",
+      "timestamp": "2026-12-23",
+      "themes": [],
+      "works": []
     },
     {
       "headline": "AI can use smartwatch signals to detect high blood pressure",
@@ -296,51 +184,40 @@
       ]
     },
     {
-      "headline": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11429-z",
+      "url": "https://www.nature.com/articles/d41586-026-03943-x",
       "timestamp": "2026-12-23",
       "themes": [
-        "language"
+        "neural"
       ],
       "works": [
         "revesso",
-        "tracing",
-        "tressa",
-        "cilindri-plexiglas",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
         "progetto-generativo-unwritten",
-        "lipogesture",
-        "body-of-words",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "novellae",
-        "ode-al-fallimento",
-        "instant-soluble",
-        "ruet-moles-machina-mundi",
-        "disoccupazione-suolo-pubblico",
-        "soglie",
-        "soft-hard",
-        "nilanka",
-        "io-nel-progetto-di-un-altro",
-        "day-doesnt-know-night",
-        "nice-to-meet-me",
-        "pentagono",
-        "lanterne",
-        "flusso",
-        "conosci-no",
-        "ordinateur"
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
       ]
     },
     {
-      "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04157-x",
-      "timestamp": "2026-12-23",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "timestamp": "2026-12-30\nT02:45:00\nZ",
       "themes": [
         "ai"
       ],
@@ -396,16 +273,80 @@
       ]
     },
     {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "timestamp": "2026-12-23",
       "themes": [
-        "pandemic"
+        "ai"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "PubPeer to pay moderators as numbers of comments climb",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04105-9",
+      "timestamp": "2026-12-23",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04180-y",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "environment"
+      ],
+      "works": [
+        "genofish",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "dynamic-equilibrium",
+        "small-root-plant-space",
+        "analog-ondograph",
+        "monument-unknown-animals",
+        "absorption",
+        "myim",
+        "pseudomonas-aeruginosa",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "natura-morta",
+        "seismic-noise"
+      ]
+    },
+    {
+      "headline": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11569-2",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "labor"
+      ],
+      "works": [
+        "still-silent-dance",
+        "autarchic-iron",
+        "disoccupazione-suolo-pubblico",
+        "repubblica-del-fare",
+        "lumpenwringer",
+        "agon"
       ]
     },
     {
@@ -453,6 +394,84 @@
       ]
     },
     {
+      "headline": "Il 2027 di Sky Arte si apre con la musica di Elisa",
+      "lang": "it",
+      "source": "Artribune",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/elisa-kintsugi-documentario-sky-arte/",
+      "timestamp": "2026-12-31T10:00:00+00:00",
+      "themes": [
+        "music"
+      ],
+      "works": [
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "sway-fune",
+        "veto-l",
+        "veto-a",
+        "aulos"
+      ]
+    },
+    {
+      "headline": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11429-z",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "language"
+      ],
+      "works": [
+        "revesso",
+        "tracing",
+        "tressa",
+        "cilindri-plexiglas",
+        "progetto-generativo-unwritten",
+        "lipogesture",
+        "body-of-words",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "novellae",
+        "ode-al-fallimento",
+        "instant-soluble",
+        "ruet-moles-machina-mundi",
+        "disoccupazione-suolo-pubblico",
+        "soglie",
+        "soft-hard",
+        "nilanka",
+        "io-nel-progetto-di-un-altro",
+        "day-doesnt-know-night",
+        "nice-to-meet-me",
+        "pentagono",
+        "lanterne",
+        "flusso",
+        "conosci-no",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "AI medical advice can turn dangerous when patients push back",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "timestamp": "2026-12-24\nT02:00:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
       "headline": "Ancient teeth in southern China are from an unresolved hominin lineage",
       "lang": "en",
       "source": "Nature briefing",
@@ -467,23 +486,22 @@
       ]
     },
     {
-      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03957-5",
+      "url": "https://www.nature.com/articles/s41586-026-11435-1",
       "timestamp": "2026-12-23",
       "themes": [
-        "ai"
+        "collective"
       ],
       "works": [
         "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "skin-to-skin",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "infiltr-azioni",
+        "binding-or-not-binding",
+        "repubblica-del-fare"
       ]
     }
   ]
