@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T22:13:47.189299+00:00",
-  "rotation_size": 20,
+  "generated_at": "2027-01-02T03:23:35.292355+00:00",
+  "rotation_size": 19,
   "silence_phrases": [
     "the world is silent on this archive for now",
     "this passage does not concern the archive",
@@ -10,79 +10,6 @@
     "the news passes through, it does not stop here"
   ],
   "rotation": [
-    {
-      "headline": "A neural clock underlying an auditory memory",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11469-5",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "memory"
-      ],
-      "works": [
-        "be-prepared-be-safe",
-        "maglioni-bianchi",
-        "still-silent-dance",
-        "tracing",
-        "memory-foam",
-        "puppet-tragedy-2023",
-        "puppet-tragedy-2024",
-        "barren-abode",
-        "deriva",
-        "escape-from-the-cave",
-        "small-root-plant-space",
-        "autarchic-iron",
-        "monument-unknown-animals",
-        "bluemoon-operation",
-        "absorption",
-        "hidden-in-plain-sight",
-        "deepest-point-tiber",
-        "ruet-moles-machina-mundi",
-        "soglie",
-        "piedi",
-        "nilanka",
-        "day-doesnt-know-night",
-        "pentagono",
-        "lanterne",
-        "tanato"
-      ]
-    },
-    {
-      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11435-1",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "collective"
-      ],
-      "works": [
-        "revesso",
-        "skin-to-skin",
-        "moving-around-skin",
-        "symbiotic-resonance",
-        "infiltr-azioni",
-        "binding-or-not-binding",
-        "repubblica-del-fare"
-      ]
-    },
-    {
-      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
-      "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
-      "timestamp": "2026-12-28\nT01:00:00\nZ",
-      "themes": [
-        "water"
-      ],
-      "works": [
-        "analog-ondograph",
-        "absorption",
-        "signum-monitorium",
-        "deepest-point-tiber",
-        "flusso"
-      ]
-    },
     {
       "headline": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
       "lang": "en",
@@ -124,52 +51,16 @@
       ]
     },
     {
-      "headline": "AI medical advice can turn dangerous when patients push back",
+      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
       "lang": "en",
       "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
-      "timestamp": "2026-12-24\nT02:00:00\nZ",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "timestamp": "2026-12-23\nT02:15:00\nZ",
       "themes": [
-        "ai"
+        "pandemic"
       ],
       "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11442-2",
-      "timestamp": "2026-12-23",
-      "themes": [],
-      "works": []
-    },
-    {
-      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03957-5",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
+        "pseudomonas-aeruginosa"
       ]
     },
     {
@@ -184,6 +75,25 @@
       "works": [
         "tracing",
         "aulos"
+      ]
+    },
+    {
+      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11435-1",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "collective"
+      ],
+      "works": [
+        "revesso",
+        "skin-to-skin",
+        "moving-around-skin",
+        "symbiotic-resonance",
+        "infiltr-azioni",
+        "binding-or-not-binding",
+        "repubblica-del-fare"
       ]
     },
     {
@@ -244,33 +154,50 @@
       ]
     },
     {
-      "headline": "Lost in the machine: what AI still can’t translate",
+      "headline": "The most compelling <cite>Science</cite> News stories of 2026—as picked by our editors",
       "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-04021-y",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "ai"
-      ],
-      "works": [
-        "revesso",
-        "occhi-eye-code-agency",
-        "progetto-generativo-unwritten",
-        "io-nel-progetto-di-un-altro",
-        "nice-to-meet-me",
-        "veto-l",
-        "veto-a",
-        "ordinateur"
-      ]
-    },
-    {
-      "headline": "Scientists keep using the wrong antibodies: three ways to fix the problem",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03321-7",
-      "timestamp": "2026-12-23",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+      "timestamp": "2026-12-28\nT08:00:00\nZ",
       "themes": [],
       "works": []
+    },
+    {
+      "headline": "A neural clock underlying an auditory memory",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/s41586-026-11469-5",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "memory"
+      ],
+      "works": [
+        "be-prepared-be-safe",
+        "maglioni-bianchi",
+        "still-silent-dance",
+        "tracing",
+        "memory-foam",
+        "puppet-tragedy-2023",
+        "puppet-tragedy-2024",
+        "barren-abode",
+        "deriva",
+        "escape-from-the-cave",
+        "small-root-plant-space",
+        "autarchic-iron",
+        "monument-unknown-animals",
+        "bluemoon-operation",
+        "absorption",
+        "hidden-in-plain-sight",
+        "deepest-point-tiber",
+        "ruet-moles-machina-mundi",
+        "soglie",
+        "piedi",
+        "nilanka",
+        "day-doesnt-know-night",
+        "pentagono",
+        "lanterne",
+        "tanato"
+      ]
     },
     {
       "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
@@ -311,16 +238,118 @@
       ]
     },
     {
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
+      "headline": "AI can use smartwatch signals to detect high blood pressure",
       "lang": "en",
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
-      "timestamp": "2026-12-23\nT02:15:00\nZ",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "timestamp": "2026-12-23",
       "themes": [
-        "pandemic"
+        "ai"
       ],
       "works": [
-        "pseudomonas-aeruginosa"
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-04096-7",
+      "timestamp": "2026-12-23",
+      "themes": [],
+      "works": []
+    },
+    {
+      "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03957-5",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "lang": "en",
+      "source": "Nature briefing",
+      "url": "https://www.nature.com/articles/d41586-026-03943-x",
+      "timestamp": "2026-12-23",
+      "themes": [
+        "neural"
+      ],
+      "works": [
+        "revesso",
+        "dna-dance-needs-action",
+        "satellite-aste-telescopiche",
+        "satellite-bussola-tappeto",
+        "satellite-colonna-nastrini",
+        "satellite-pila-foam",
+        "biofeedback-vegetale",
+        "progetto-generativo-unwritten",
+        "moving-around-skin",
+        "tote",
+        "symbiotic-resonance",
+        "sneak-peek",
+        "binding-or-not-binding",
+        "braccio",
+        "apaf1-bcl2",
+        "veto-l",
+        "veto-a"
+      ]
+    },
+    {
+      "headline": "AI medical advice can turn dangerous when patients push back",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "timestamp": "2026-12-24\nT02:00:00\nZ",
+      "themes": [
+        "ai"
+      ],
+      "works": [
+        "revesso",
+        "occhi-eye-code-agency",
+        "progetto-generativo-unwritten",
+        "io-nel-progetto-di-un-altro",
+        "nice-to-meet-me",
+        "veto-l",
+        "veto-a",
+        "ordinateur"
+      ]
+    },
+    {
+      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+      "lang": "en",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "timestamp": "2026-12-28\nT01:00:00\nZ",
+      "themes": [
+        "water"
+      ],
+      "works": [
+        "analog-ondograph",
+        "absorption",
+        "signum-monitorium",
+        "deepest-point-tiber",
+        "flusso"
       ]
     },
     {
@@ -354,10 +383,10 @@
       ]
     },
     {
-      "headline": "AI can use smartwatch signals to detect high blood pressure",
+      "headline": "Lost in the machine: what AI still can’t translate",
       "lang": "en",
       "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y",
       "timestamp": "2026-12-23",
       "themes": [
         "ai"
@@ -372,15 +401,6 @@
         "veto-a",
         "ordinateur"
       ]
-    },
-    {
-      "headline": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/s41586-026-11451-1",
-      "timestamp": "2026-12-23",
-      "themes": [],
-      "works": []
     },
     {
       "headline": "Large language model use distorts the scientific record with hallucinated citations",
@@ -424,35 +444,6 @@
         "flusso",
         "conosci-no",
         "ordinateur"
-      ]
-    },
-    {
-      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
-      "lang": "en",
-      "source": "Nature briefing",
-      "url": "https://www.nature.com/articles/d41586-026-03943-x",
-      "timestamp": "2026-12-23",
-      "themes": [
-        "neural"
-      ],
-      "works": [
-        "revesso",
-        "dna-dance-needs-action",
-        "satellite-aste-telescopiche",
-        "satellite-bussola-tappeto",
-        "satellite-colonna-nastrini",
-        "satellite-pila-foam",
-        "biofeedback-vegetale",
-        "progetto-generativo-unwritten",
-        "moving-around-skin",
-        "tote",
-        "symbiotic-resonance",
-        "sneak-peek",
-        "binding-or-not-binding",
-        "braccio",
-        "apaf1-bcl2",
-        "veto-l",
-        "veto-a"
       ]
     }
   ]
